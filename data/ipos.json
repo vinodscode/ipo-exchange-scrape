@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T04:30:38Z",
+ "generatedAt": "2026-12-08T04:42:14Z",
  "sources": {
   "nse": {
    "ok": true,
@@ -11,11 +11,798 @@
   }
  },
  "counts": {
-  "open": 8,
-  "upcoming": 2,
-  "closed": 73
+  "open": 9,
+  "upcoming": 3,
+  "closed": 74
  },
  "ipos": [
+  {
+   "id": "mehta-hitech-industries",
+   "companyName": "Mehta Hitech Industries Limited",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": "MEHTAHITEC",
+   "bseScripCode": null,
+   "series": "EQ",
+   "status": "open",
+   "issueType": "Book Building",
+   "issueStartDate": "2026-12-08",
+   "issueEndDate": "2026-12-10",
+   "listingDate": null,
+   "priceBand": {
+    "min": 225.0,
+    "max": 240.0,
+    "currency": "INR"
+   },
+   "issuePrice": null,
+   "faceValue": 10.0,
+   "lotSize": 60,
+   "issueSize": {
+    "shares": null,
+    "amount": null
+   },
+   "leadManagers": [
+    "Beeline Capital Advisors Private Limited"
+   ],
+   "registrar": "KFIN Technologies Limited",
+   "subscription": {
+    "timesSubscribed": 0.024647700079766018,
+    "sharesOffered": 4513200,
+    "sharesBid": 111240,
+    "categories": null
+   },
+   "urls": {
+    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=MEHTAHITEC&series=EQ&type=Active",
+    "bse": null
+   },
+   "raw": {
+    "nse": {
+     "list": {
+      "companyName": "Mehta Hitech Industries Limited",
+      "issueEndDate": "10-Dec-2026",
+      "issuePrice": "Rs.225 to Rs.240",
+      "issueSize": "4513200",
+      "issueStartDate": "08-Dec-2026",
+      "issueType": "Fresh Issue",
+      "oldSymbol": null,
+      "orderEndDate": "2026-12-10 00:00:00",
+      "orderStartDate": "2026-12-08 00:00:00",
+      "segment": "Equity",
+      "series": "EQ",
+      "status": "Active",
+      "symbol": "MEHTAHITEC",
+      "category": "Total",
+      "noOfSharesOffered": "4513200.0",
+      "noOfTime": "0.024647700079766018",
+      "noOfsharesBid": "111240.0",
+      "srNo": null,
+      "noOfShareOfferedcons": "0.0",
+      "noOfSharesBidcons": "0.0",
+      "noOfTotalMeantcons": "0.00",
+      "categorycons": "Total"
+     },
+     "detail": {
+      "companyName": "MEHTAHITEC",
+      "metaInfo": {},
+      "bidDetails": [
+       {
+        "category": "Qualified Institutional Buyers(QIBs)",
+        "noOfSharesOffered": "1255200",
+        "noOfTime": "0.0",
+        "noOfsharesBid": "0",
+        "srNo": "1"
+       },
+       {
+        "category": "Foreign Institutional Investors(FIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(a)"
+       },
+       {
+        "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(b)"
+       },
+       {
+        "category": "Mutual funds",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(c)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(d)"
+       },
+       {
+        "category": "Non Institutional Investors",
+        "noOfSharesOffered": "941400",
+        "noOfTime": "0.05277246653919694",
+        "noOfsharesBid": "49680",
+        "srNo": "2"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+        "noOfSharesOffered": "627600",
+        "noOfTime": "0.040152963671128104",
+        "noOfsharesBid": "25200",
+        "srNo": "2.1"
+       },
+       {
+        "category": "Corporates",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.1(a)"
+       },
+       {
+        "category": "Individuals(Other than RIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "25200",
+        "srNo": "2.1(b)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.1(c)"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+        "noOfSharesOffered": "313800",
+        "noOfTime": "0.07801147227533461",
+        "noOfsharesBid": "24480",
+        "srNo": "2.2"
+       },
+       {
+        "category": "Corporates",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.2(a)"
+       },
+       {
+        "category": "Individuals(Other than RIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "24480",
+        "srNo": "2.2(b)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.2(c)"
+       },
+       {
+        "category": "Retail Individual Investors(RIIs)",
+        "noOfSharesOffered": "2196600",
+        "noOfTime": "0.028025129745971045",
+        "noOfsharesBid": "61560",
+        "srNo": "3"
+       },
+       {
+        "category": "Cut Off",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "60720",
+        "srNo": "3(a)"
+       },
+       {
+        "category": "Price bids",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "840",
+        "srNo": "3(b)"
+       },
+       {
+        "category": "Employees",
+        "noOfSharesOffered": "120000",
+        "noOfTime": "0.0",
+        "noOfsharesBid": "0",
+        "srNo": "4"
+       },
+       {
+        "category": "Cut Off",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "4(a)"
+       },
+       {
+        "category": "Price Bids",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "4(b)"
+       },
+       {
+        "category": "Total",
+        "noOfSharesOffered": "4513200.0",
+        "noOfTime": "0.024647700079766018",
+        "noOfsharesBid": "111240.0",
+        "srNo": null
+       }
+      ],
+      "issueInfo": {
+       "dataList": [
+        {
+         "title": "Mehta Hitech Industries Limited ",
+         "value": ""
+        },
+        {
+         "title": null,
+         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 28 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall at all times maintain the electronic records relating to such forms for a minimum period of three years.\""
+        },
+        {
+         "title": "Symbol",
+         "value": "MEHTAHITEC"
+        },
+        {
+         "title": "Issue Period",
+         "value": "08-Dec-2026 to 10-Dec-2026"
+        },
+        {
+         "title": "Cut-off time for UPI Mandate Confirmation",
+         "value": "\"10-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.\""
+        },
+        {
+         "title": "Issue Size",
+         "value": "\"Initial Public Offer comprising of Fresh Issue of upto 6,396,000 Equity Shares (Including Eligible Employee Reservation portion of up to 1,20,000 Equity Shares and Anchor allocation portion of 18,82,800 Equity Shares)\""
+        },
+        {
+         "title": "Issue Type",
+         "value": "Book Building"
+        },
+        {
+         "title": "Price Range",
+         "value": "Rs. 225 to Rs. 240 per Equity Share"
+        },
+        {
+         "title": "Discount",
+         "value": "Rs. 22 per equity share to Eligible Employees"
+        },
+        {
+         "title": "Face Value",
+         "value": "Rs. 10 per Equity Share"
+        },
+        {
+         "title": "Tick Size",
+         "value": "Re. 1"
+        },
+        {
+         "title": "Bid Lot",
+         "value": "60 Equity Shares and in multiples thereof"
+        },
+        {
+         "title": "Minimum Order Quantity",
+         "value": "60 Equity Shares"
+        },
+        {
+         "title": "Maximum Subscription Amount for Retail Investor",
+         "value": "\"Rs. 2,00,000\""
+        },
+        {
+         "title": "Maximum Subscription Amount for Employee",
+         "value": "\"Rs. 5,00,000\""
+        },
+        {
+         "title": "Maximum Bid Quantity for QIB Investors",
+         "value": "\"45,13,200 Equity Shares in multiple of 60 Equity Shares\""
+        },
+        {
+         "title": "Maximum Bid Quantity for NIB Investors",
+         "value": "\"32,58,000 Equity Shares in multiple of 60 Equity Shares\""
+        },
+        {
+         "title": "IPO Market Timings",
+         "value": "10.00 a.m. to 5.00 p.m."
+        },
+        {
+         "title": "Book Running Lead Managers",
+         "value": "Beeline Capital Advisors Private Limited"
+        },
+        {
+         "title": "Sponsor Bank",
+         "value": "ICICI Bank Limited"
+        },
+        {
+         "title": "Categories",
+         "value": "\"FI, IC, MF, FII, OTH, CO, IND, NOH and EMP\""
+        },
+        {
+         "title": "Sub-Categories applicable for UPI",
+         "value": "IND and EMP (upto Rs 5 Lakhs)"
+        },
+        {
+         "title": "Name of the Registrar",
+         "value": "KFIN Technologies Limited"
+        },
+        {
+         "title": "Address of the Registrar",
+         "value": "\"301, The Centrium, 3rd Floor 57, Lal Bahadur Shastri Road, Nav Pada, Kurla (West), Mumbai 400070, Maharashtra, India\""
+        },
+        {
+         "title": "Contact person name number and Email id",
+         "value": "\"M. Murali Krishna , +91 40 67162222, mehta.ipo@kfintech.com\""
+        },
+        {
+         "title": "e-form link",
+         "value": "https://bidcollection.nseindia.com/asba/"
+        },
+        {
+         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
+         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
+        },
+        {
+         "title": "Ratios / Basis of Issue Price",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MEHTAHITEC.zip"
+        },
+        {
+         "title": "Red Herring Prospectus",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_MEHTAHITEC.zip"
+        },
+        {
+         "title": "Bidding Centers",
+         "value": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_MEHTAHITEC.zip"
+        },
+        {
+         "title": "Sample Application Forms",
+         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_MEHTAHITEC.zip"
+        },
+        {
+         "title": "Security Parameters (Pre Anchor)",
+         "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_MEHTAHITEC.zip"
+        },
+        {
+         "title": "Security Parameters (Post Anchor)",
+         "value": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_MEHTAHITEC.zip"
+        },
+        {
+         "title": "Anchor Allocation Report",
+         "value": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MEHTAHITEC.zip"
+        },
+        {
+         "title": "Processing of ASBA Applications",
+         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
+        },
+        {
+         "title": "Remark",
+         "value": "\"The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO only.\""
+        },
+        {
+         "title": "List of mobile applications accepting UPI as Payment Option",
+         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
+        },
+        {
+         "title": "Video link  for UPI based ASBA process",
+         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
+        },
+        {
+         "title": "Video link  for BHIM UPI Registration",
+         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
+        }
+       ],
+       "symbol": "MEHTAHITEC"
+      },
+      "activeCat": {
+       "dataList": [
+        {
+         "category": "Category",
+         "noOfShareOffered": "No.of shares offered/reserved",
+         "noOfSharesBid": "No. of shares bid for",
+         "noOfTotalMeant": "No. of times of total meant for the category",
+         "srNo": "Sr.No."
+        },
+        {
+         "category": "Total",
+         "noOfShareOffered": "0.0",
+         "noOfSharesBid": "0.0",
+         "noOfTotalMeant": "0.00",
+         "srNo": null
+        }
+       ],
+       "heading": null,
+       "symbol": null,
+       "updateTime": "Updated as on null"
+      }
+     }
+    },
+    "bse": {}
+   }
+  },
+  {
+   "id": "milestone-gears",
+   "companyName": "Milestone Gears Limited",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": "MILEGEARS",
+   "bseScripCode": null,
+   "series": "EQ",
+   "status": "open",
+   "issueType": "100% Book Building",
+   "issueStartDate": "2026-12-08",
+   "issueEndDate": "2026-12-10",
+   "listingDate": null,
+   "priceBand": {
+    "min": 211.0,
+    "max": 222.0,
+    "currency": "INR"
+   },
+   "issuePrice": null,
+   "faceValue": 2.0,
+   "lotSize": 67,
+   "issueSize": {
+    "shares": 13175673,
+    "amount": null
+   },
+   "leadManagers": [
+    "JM Financial Limited",
+    "AXIS Capital Limited",
+    "Motilal Oswal Investment Advisors Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "subscription": {
+    "timesSubscribed": 8.181854128407778,
+    "sharesOffered": 3,
+    "sharesBid": 26465,
+    "categories": null
+   },
+   "urls": {
+    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=MILEGEARS&series=EQ&type=Active",
+    "bse": null
+   },
+   "raw": {
+    "nse": {
+     "list": {
+      "companyName": "Milestone Gears Limited",
+      "issueEndDate": "10-Dec-2026",
+      "issuePrice": "Rs.211 to Rs.222",
+      "issueSize": "32345969",
+      "issueStartDate": "08-Dec-2026",
+      "issueType": "Offer for Sale + Fresh Issue",
+      "oldSymbol": null,
+      "orderEndDate": "2026-12-10 00:00:00",
+      "orderStartDate": "2026-12-08 00:00:00",
+      "segment": "Equity",
+      "series": "EQ",
+      "status": "Active",
+      "symbol": "MILEGEARS",
+      "category": "Total",
+      "noOfSharesOffered": "3.2345969E7",
+      "noOfTime": "8.181854128407778E-4",
+      "noOfsharesBid": "26465.0",
+      "srNo": null,
+      "noOfShareOfferedcons": "0.0",
+      "noOfSharesBidcons": "0.0",
+      "noOfTotalMeantcons": "0.00",
+      "categorycons": "Total"
+     },
+     "detail": {
+      "companyName": "MILEGEARS",
+      "metaInfo": {},
+      "bidDetails": [
+       {
+        "category": "Qualified Institutional Buyers(QIBs)",
+        "noOfSharesOffered": "9241705",
+        "noOfTime": "0.0",
+        "noOfsharesBid": "0",
+        "srNo": "1"
+       },
+       {
+        "category": "Foreign Institutional Investors(FIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(a)"
+       },
+       {
+        "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(b)"
+       },
+       {
+        "category": "Mutual funds",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(c)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(d)"
+       },
+       {
+        "category": "Non Institutional Investors",
+        "noOfSharesOffered": "6931279",
+        "noOfTime": "1.3532855913028462E-4",
+        "noOfsharesBid": "938",
+        "srNo": "2"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+        "noOfSharesOffered": "4620853",
+        "noOfTime": "0.0",
+        "noOfsharesBid": "0",
+        "srNo": "2.1"
+       },
+       {
+        "category": "Corporates",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.1(a)"
+       },
+       {
+        "category": "Individuals(Other than RIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.1(b)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.1(c)"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+        "noOfSharesOffered": "2310426",
+        "noOfTime": "4.059857359638439E-4",
+        "noOfsharesBid": "938",
+        "srNo": "2.2"
+       },
+       {
+        "category": "Corporates",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.2(a)"
+       },
+       {
+        "category": "Individuals(Other than RIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "938",
+        "srNo": "2.2(b)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "2.2(c)"
+       },
+       {
+        "category": "Retail Individual Investors(RIIs)",
+        "noOfSharesOffered": "16172985",
+        "noOfTime": "0.001578372823569675",
+        "noOfsharesBid": "25527",
+        "srNo": "3"
+       },
+       {
+        "category": "Cut Off",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "25058",
+        "srNo": "3(a)"
+       },
+       {
+        "category": "Price bids",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "469",
+        "srNo": "3(b)"
+       },
+       {
+        "category": "Total",
+        "noOfSharesOffered": "3.2345969E7",
+        "noOfTime": "8.181854128407778E-4",
+        "noOfsharesBid": "26465.0",
+        "srNo": null
+       }
+      ],
+      "issueInfo": {
+       "dataList": [
+        {
+         "title": "Milestone Gears Limited",
+         "value": ""
+        },
+        {
+         "title": null,
+         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 28 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall at all times maintain the electronic records relating to such forms for a minimum period of three years.\""
+        },
+        {
+         "title": "Symbol",
+         "value": "MILEGEARS"
+        },
+        {
+         "title": "Issue Period",
+         "value": "08-Dec-2026 to 10-Dec-2026"
+        },
+        {
+         "title": "Cut-off time for UPI Mandate Confirmation",
+         "value": "\"10-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.\""
+        },
+        {
+         "title": "Issue Size",
+         "value": "\"Initial Public Offer comprising of Fresh issue aggregating up to Rs. 8000 million and Offer for Sale aggregating up to Rs. 1750 million (including Anchor Allocation portion of 1,31,75,673 Equity Shares)\""
+        },
+        {
+         "title": "Issue Type",
+         "value": "100% Book Building"
+        },
+        {
+         "title": "Price Range",
+         "value": "Rs. 211 to Rs. 222 per Equity Share"
+        },
+        {
+         "title": "Discount",
+         "value": "NA"
+        },
+        {
+         "title": "Face Value",
+         "value": "Rs. 2 per Equity Share"
+        },
+        {
+         "title": "Tick Size",
+         "value": "Re. 1"
+        },
+        {
+         "title": "Bid Lot",
+         "value": "67 Equity Shares and in multiples thereof"
+        },
+        {
+         "title": "Minimum Order Quantity",
+         "value": "67 Equity Shares"
+        },
+        {
+         "title": "Maximum Subscription Amount for Retail Investor",
+         "value": "\"Rs. 2,00,000\""
+        },
+        {
+         "title": "Maximum Bid Quantity for QIB Investors",
+         "value": "\"3,23,45,925 Equity Shares in multiple of 67 Equity Shares\""
+        },
+        {
+         "title": "Maximum Bid Quantity for NIB Investors",
+         "value": "\"2,31,04,213 Equity Shares in multiple of 67 Equity Shares\""
+        },
+        {
+         "title": "IPO Market Timings",
+         "value": "10.00 a.m. to 5.00 p.m."
+        },
+        {
+         "title": "Book Running Lead Managers",
+         "value": "\"JM Financial Limited, AXIS Capital Limited and Motilal Oswal Investment Advisors Limited\""
+        },
+        {
+         "title": "Sponsor Bank",
+         "value": "Axis Bank Limited and HDFC Bank Limited"
+        },
+        {
+         "title": "Categories",
+         "value": "\"FI, IC, MF, FII, OTH, CO, IND, NOH\""
+        },
+        {
+         "title": "Sub-Categories applicable for UPI",
+         "value": "IND (upto 5 Lakhs)"
+        },
+        {
+         "title": "Name of the Registrar",
+         "value": "KFin Technologies Limited"
+        },
+        {
+         "title": "Address of the Registrar",
+         "value": "\"Selenium, Tower B, Plot No. 31 and 32, Gachibowli, Financial District, Nanakramguda, Serilingampally, Hyderabad 500 032, Telangana, India\""
+        },
+        {
+         "title": "Contact person name number and Email id",
+         "value": "\"Williams R, +91 40 6716 2222, milestone.ipo@kfintech.com\""
+        },
+        {
+         "title": "e-form link",
+         "value": "https://bidcollection.nseindia.com/asba"
+        },
+        {
+         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
+         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
+        },
+        {
+         "title": "Ratios / Basis of Issue Price",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MILEGEARS.zip"
+        },
+        {
+         "title": "Red Herring Prospectus",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip"
+        },
+        {
+         "title": "Bidding Centers",
+         "value": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_MILEGEARS.zip"
+        },
+        {
+         "title": "Sample Application Forms",
+         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_MILEGEARS.zip"
+        },
+        {
+         "title": "Security Parameters (Pre Anchor)",
+         "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_MILEGEARS.zip"
+        },
+        {
+         "title": "Security Parameters (Post Anchor)",
+         "value": "https://nsearchives.nseindia.com/content/ipo/POSTANCHOR_PARAMETERS_MILEGEARS.zip"
+        },
+        {
+         "title": "Anchor Allocation Report",
+         "value": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MILEGEARS.zip"
+        },
+        {
+         "title": "Processing of ASBA Applications",
+         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
+        },
+        {
+         "title": "Remark",
+         "value": "\"The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO only.\""
+        },
+        {
+         "title": "List of mobile applications accepting UPI as Payment Option",
+         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
+        },
+        {
+         "title": "Video link  for UPI based ASBA process",
+         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
+        },
+        {
+         "title": "Video link  for BHIM UPI Registration",
+         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
+        }
+       ],
+       "symbol": "MILEGEARS"
+      },
+      "activeCat": {
+       "dataList": [
+        {
+         "category": "Category",
+         "noOfShareOffered": "No.of shares offered/reserved",
+         "noOfSharesBid": "No. of shares bid for",
+         "noOfTotalMeant": "No. of times of total meant for the category",
+         "srNo": "Sr.No."
+        },
+        {
+         "category": "Total",
+         "noOfShareOffered": "0.0",
+         "noOfSharesBid": "0.0",
+         "noOfTotalMeant": "0.00",
+         "srNo": null
+        }
+       ],
+       "heading": null,
+       "symbol": null,
+       "updateTime": "Updated as on null"
+      }
+     }
+    },
+    "bse": {}
+   }
+  },
   {
    "id": "gujarat-victory-forgings",
    "companyName": "Gujarat Victory Forgings Limited",
@@ -48,10 +835,14 @@
    ],
    "registrar": "KFin Technologies Limited",
    "subscription": {
-    "timesSubscribed": 0.0,
-    "sharesOffered": 0,
-    "sharesBid": 0,
-    "categories": null
+    "timesSubscribed": 0.48023783783783786,
+    "sharesOffered": 1,
+    "sharesBid": 6219080,
+    "categories": {
+     "qib": 0.7223924324324325,
+     "nii": 1.063556036036036,
+     "retail": 0.4892583783783784
+    }
    },
    "urls": {
     "nse": "https://www.nseindia.com/market-data/issue-information?symbol=GUJVICTORY&series=EQ&type=Active",
@@ -74,13 +865,13 @@
       "status": "Active",
       "symbol": "GUJVICTORY",
       "category": "Total",
-      "noOfSharesOffered": "0.0",
-      "noOfTime": "0.00",
-      "noOfsharesBid": "0.0",
+      "noOfSharesOffered": "1.295E7",
+      "noOfTime": "0.48023783783783786",
+      "noOfsharesBid": "6219080.0",
       "srNo": null,
-      "noOfShareOfferedcons": "0.0",
-      "noOfSharesBidcons": "0.0",
-      "noOfTotalMeantcons": "0.00",
+      "noOfShareOfferedcons": "1.295E7",
+      "noOfSharesBidcons": "8792168.0",
+      "noOfTotalMeantcons": "0.6789318918918918",
       "categorycons": "Total"
      },
      "detail": {
@@ -88,10 +879,129 @@
       "metaInfo": {},
       "bidDetails": [
        {
+        "category": "Qualified Institutional Buyers(QIBs)",
+        "noOfSharesOffered": "3700000",
+        "noOfTime": "0.35560756756756756",
+        "noOfsharesBid": "1315748",
+        "srNo": "1"
+       },
+       {
+        "category": "Foreign Institutional Investors(FIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "1315748",
+        "srNo": "1(a)"
+       },
+       {
+        "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(b)"
+       },
+       {
+        "category": "Mutual funds",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(c)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "0",
+        "srNo": "1(d)"
+       },
+       {
+        "category": "Non Institutional Investors",
+        "noOfSharesOffered": "2775000",
+        "noOfTime": "0.9386104504504504",
+        "noOfsharesBid": "2604644",
+        "srNo": "2"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+        "noOfSharesOffered": "1850000",
+        "noOfTime": "1.0219016216216217",
+        "noOfsharesBid": "1890518",
+        "srNo": "2.1"
+       },
+       {
+        "category": "Corporates",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "6664",
+        "srNo": "2.1(a)"
+       },
+       {
+        "category": "Individuals(Other than RIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "1548302",
+        "srNo": "2.1(b)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "335552",
+        "srNo": "2.1(c)"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+        "noOfSharesOffered": "925000",
+        "noOfTime": "0.7720281081081081",
+        "noOfsharesBid": "714126",
+        "srNo": "2.2"
+       },
+       {
+        "category": "Corporates",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "1372",
+        "srNo": "2.2(a)"
+       },
+       {
+        "category": "Individuals(Other than RIIs)",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "701092",
+        "srNo": "2.2(b)"
+       },
+       {
+        "category": "Others",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "11662",
+        "srNo": "2.2(c)"
+       },
+       {
+        "category": "Retail Individual Investors(RIIs)",
+        "noOfSharesOffered": "6475000",
+        "noOfTime": "0.3550097297297297",
+        "noOfsharesBid": "2298688",
+        "srNo": "3"
+       },
+       {
+        "category": "Cut Off",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "2143554",
+        "srNo": "3(a)"
+       },
+       {
+        "category": "Price bids",
+        "noOfSharesOffered": "",
+        "noOfTime": "",
+        "noOfsharesBid": "155134",
+        "srNo": "3(b)"
+       },
+       {
         "category": "Total",
-        "noOfSharesOffered": "0.0",
-        "noOfTime": "0.00",
-        "noOfsharesBid": "0.0",
+        "noOfSharesOffered": "1.295E7",
+        "noOfTime": "0.48023783783783786",
+        "noOfsharesBid": "6219080.0",
         "srNo": null
        }
       ],
@@ -262,16 +1172,135 @@
          "srNo": "Sr.No."
         },
         {
+         "category": "Qualified Institutional Buyers(QIBs)",
+         "noOfShareOffered": "3700000",
+         "noOfSharesBid": "2672852",
+         "noOfTotalMeant": "0.7223924324324325",
+         "srNo": "1"
+        },
+        {
+         "category": "Foreign Institutional Investors(FIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "2631496",
+         "noOfTotalMeant": "",
+         "srNo": "1(a)"
+        },
+        {
+         "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(b)"
+        },
+        {
+         "category": "Mutual funds",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(c)"
+        },
+        {
+         "category": "Others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "41356",
+         "noOfTotalMeant": "",
+         "srNo": "1(d)"
+        },
+        {
+         "category": "Non Institutional Investors",
+         "noOfShareOffered": "2775000",
+         "noOfSharesBid": "2951368",
+         "noOfTotalMeant": "1.063556036036036",
+         "srNo": "2"
+        },
+        {
+         "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+         "noOfShareOffered": "1850000",
+         "noOfSharesBid": "2105922",
+         "noOfTotalMeant": "1.1383362162162163",
+         "srNo": "2.1"
+        },
+        {
+         "category": "Corporates",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "75264",
+         "noOfTotalMeant": "",
+         "srNo": "2.1(a)"
+        },
+        {
+         "category": "Individuals(Other than RIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "1695106",
+         "noOfTotalMeant": "",
+         "srNo": "2.1(b)"
+        },
+        {
+         "category": "Others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "335552",
+         "noOfTotalMeant": "",
+         "srNo": "2.1(c)"
+        },
+        {
+         "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+         "noOfShareOffered": "925000",
+         "noOfSharesBid": "845446",
+         "noOfTotalMeant": "0.9139956756756756",
+         "srNo": "2.2"
+        },
+        {
+         "category": "Corporates",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "1372",
+         "noOfTotalMeant": "",
+         "srNo": "2.2(a)"
+        },
+        {
+         "category": "Individuals(Other than RIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "832412",
+         "noOfTotalMeant": "",
+         "srNo": "2.2(b)"
+        },
+        {
+         "category": "Others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "11662",
+         "noOfTotalMeant": "",
+         "srNo": "2.2(c)"
+        },
+        {
+         "category": "Retail Individual Investors(RIIs)",
+         "noOfShareOffered": "6475000",
+         "noOfSharesBid": "3167948",
+         "noOfTotalMeant": "0.4892583783783784",
+         "srNo": "3"
+        },
+        {
+         "category": "Cut Off",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "2954406",
+         "noOfTotalMeant": "",
+         "srNo": "3(a)"
+        },
+        {
+         "category": "Price bids",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "213542",
+         "noOfTotalMeant": "",
+         "srNo": "3(b)"
+        },
+        {
          "category": "Total",
-         "noOfShareOffered": "0.0",
-         "noOfSharesBid": "0.0",
-         "noOfTotalMeant": "0.00",
+         "noOfShareOffered": "1.295E7",
+         "noOfSharesBid": "8792168.0",
+         "noOfTotalMeant": "0.6789318918918918",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on null"
+       "updateTime": "Updated as on 07-Dec-2026 17:00:00"
       }
      }
     },
@@ -309,10 +1338,13 @@
    ],
    "registrar": "Mufg Intime India Private Limited",
    "subscription": {
-    "timesSubscribed": 0.0,
+    "timesSubscribed": 2.02,
     "sharesOffered": 4134000,
-    "sharesBid": null,
-    "categories": null
+    "sharesBid": 8368000,
+    "categories": {
+     "qib": 0.0,
+     "nii": 0.0
+    }
    },
    "urls": {
     "nse": "https://www.nseindia.com/market-data/issue-information?symbol=SFABTECH&series=SME&type=Active",
@@ -334,18 +1366,108 @@
       "series": "SME",
       "status": "Active",
       "symbol": "SFABTECH",
-      "noOfsharesBid": "",
+      "noOfsharesBid": "8368000",
       "noOfSharesOffered": "4134000",
-      "noOfTime": ""
+      "noOfTime": "2.02"
      },
      "detail": {
       "companyName": "SFABTECH",
       "metaInfo": {},
       "bidDetails": [
        {
-        "category": "Total",
+        "category": "Qualified Institutional Buyers(QIBs)",
+        "noOfshareBid": "3844000",
+        "noofapplication": "1",
+        "srNo": "1"
+       },
+       {
+        "category": "Foreign Institutional Investors(FIIs)",
         "noOfshareBid": "0",
         "noofapplication": "0",
+        "srNo": "1(a)"
+       },
+       {
+        "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "1(b)"
+       },
+       {
+        "category": "Mutual funds",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "1(c)"
+       },
+       {
+        "category": "Others",
+        "noOfshareBid": "3844000",
+        "noofapplication": "1",
+        "srNo": "1(d)"
+       },
+       {
+        "category": "Non Institutional Investors",
+        "noOfshareBid": "4284000",
+        "noofapplication": "293",
+        "srNo": "2"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+        "noOfshareBid": "4032000",
+        "noofapplication": "252",
+        "srNo": "2.1"
+       },
+       {
+        "category": "Corporates",
+        "noOfshareBid": "112000",
+        "noofapplication": "7",
+        "srNo": "2.1(a)"
+       },
+       {
+        "category": "Individuals(IND category bidding for more than 2 Lots)",
+        "noOfshareBid": "3808000",
+        "noofapplication": "238",
+        "srNo": "2.1(b)"
+       },
+       {
+        "category": "Others",
+        "noOfshareBid": "112000",
+        "noofapplication": "7",
+        "srNo": "2.1(c)"
+       },
+       {
+        "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+        "noOfshareBid": "252000",
+        "noofapplication": "41",
+        "srNo": "2.2"
+       },
+       {
+        "category": "Corporates",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "2.2(a)"
+       },
+       {
+        "category": "Individuals(IND category bidding for more than 2 Lots)",
+        "noOfshareBid": "234000",
+        "noofapplication": "38",
+        "srNo": "2.2(b)"
+       },
+       {
+        "category": "Others",
+        "noOfshareBid": "18000",
+        "noofapplication": "3",
+        "srNo": "2.2(c)"
+       },
+       {
+        "category": "Individual Investors (IND category bidding for 2 Lots)",
+        "noOfshareBid": "240000",
+        "noofapplication": "60",
+        "srNo": "3"
+       },
+       {
+        "category": "Total",
+        "noOfshareBid": "8368000",
+        "noofapplication": "354",
         "srNo": null
        }
       ],
@@ -493,16 +1615,114 @@
          "srNo": "Sr.No."
         },
         {
+         "category": "Qualified Institutional Buyers(QIBs)",
+         "noOfShareOffered": "0",
+         "noOfSharesBid": "3844000",
+         "noOfTotalMeant": "0.00",
+         "srNo": "1"
+        },
+        {
+         "category": "Foreign Institutional Investors(FIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(a)"
+        },
+        {
+         "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(b)"
+        },
+        {
+         "category": "Mutual funds",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(c)"
+        },
+        {
+         "category": "Others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "3844000",
+         "noOfTotalMeant": "",
+         "srNo": "1(d)"
+        },
+        {
+         "category": "Non Institutional Investors",
+         "noOfShareOffered": "0",
+         "noOfSharesBid": "4250000",
+         "noOfTotalMeant": "0.00",
+         "srNo": "2"
+        },
+        {
+         "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
+         "noOfShareOffered": "0",
+         "noOfSharesBid": "4016000",
+         "noOfTotalMeant": "0.00",
+         "srNo": "2.1"
+        },
+        {
+         "category": "Corporates",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "112000",
+         "noOfTotalMeant": "",
+         "srNo": "2.1(a)"
+        },
+        {
+         "category": "Individuals(Other than RIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "3792000",
+         "noOfTotalMeant": "",
+         "srNo": "2.1(b)"
+        },
+        {
+         "category": "Others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "112000",
+         "noOfTotalMeant": "",
+         "srNo": "2.1(c)"
+        },
+        {
+         "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
+         "noOfShareOffered": "0",
+         "noOfSharesBid": "234000",
+         "noOfTotalMeant": "0.00",
+         "srNo": "2.2"
+        },
+        {
+         "category": "Corporates",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "2.2(a)"
+        },
+        {
+         "category": "Individuals(Other than RIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "216000",
+         "noOfTotalMeant": "",
+         "srNo": "2.2(b)"
+        },
+        {
+         "category": "Others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "18000",
+         "noOfTotalMeant": "",
+         "srNo": "2.2(c)"
+        },
+        {
          "category": "Total",
          "noOfShareOffered": "0.0",
-         "noOfSharesBid": "0.0",
+         "noOfSharesBid": "8094000.0",
          "noOfTotalMeant": "0.00",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on null"
+       "updateTime": "Updated as on 07-Dec-2026 17:00:00"
       }
      }
     },
@@ -540,10 +1760,13 @@
    ],
    "registrar": "Integrated Registry Management Services Private Limited",
    "subscription": {
-    "timesSubscribed": 0.0,
+    "timesSubscribed": 0.05,
     "sharesOffered": 6510400,
-    "sharesBid": null,
-    "categories": null
+    "sharesBid": 332800,
+    "categories": {
+     "qib": 0.0,
+     "nii": 0.0
+    }
    },
    "urls": {
     "nse": "https://www.nseindia.com/market-data/issue-information?symbol=YOGIRAJ&series=SME&type=Active",
@@ -565,18 +1788,78 @@
       "series": "SME",
       "status": "Active",
       "symbol": "YOGIRAJ",
-      "noOfsharesBid": "",
+      "noOfsharesBid": "332800",
       "noOfSharesOffered": "6510400",
-      "noOfTime": ""
+      "noOfTime": "0.05"
      },
      "detail": {
       "companyName": "YOGIRAJ",
       "metaInfo": {},
       "bidDetails": [
        {
-        "category": "Total",
+        "category": "Qualified Institutional Buyers(QIBs)",
         "noOfshareBid": "0",
         "noofapplication": "0",
+        "srNo": "1"
+       },
+       {
+        "category": "Foreign Institutional Investors(FIIs)",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "1(a)"
+       },
+       {
+        "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "1(b)"
+       },
+       {
+        "category": "Mutual funds",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "1(c)"
+       },
+       {
+        "category": "Others",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "1(d)"
+       },
+       {
+        "category": "Non Institutional Investors",
+        "noOfshareBid": "16000",
+        "noofapplication": "3",
+        "srNo": "2"
+       },
+       {
+        "category": "Corporates",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "2(a)"
+       },
+       {
+        "category": "Individuals(IND category bidding for more than 2 Lots)",
+        "noOfshareBid": "16000",
+        "noofapplication": "3",
+        "srNo": "2(b)"
+       },
+       {
+        "category": "others",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": "2(c)"
+       },
+       {
+        "category": "Individual Investors (IND category bidding for 2 Lots)",
+        "noOfshareBid": "316800",
+        "noofapplication": "99",
+        "srNo": "3"
+       },
+       {
+        "category": "Total",
+        "noOfshareBid": "332800",
+        "noofapplication": "102",
         "srNo": null
        }
       ],
@@ -712,16 +1995,79 @@
          "srNo": "Sr.No."
         },
         {
+         "category": "Qualified Institutional Buyers(QIBs)",
+         "noOfShareOffered": "0",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "0.00",
+         "srNo": "1"
+        },
+        {
+         "category": "Foreign Institutional Investors(FIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(a)"
+        },
+        {
+         "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(b)"
+        },
+        {
+         "category": "Mutual funds",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(c)"
+        },
+        {
+         "category": "Others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "1(d)"
+        },
+        {
+         "category": "Non Institutional Investors",
+         "noOfShareOffered": "0",
+         "noOfSharesBid": "16000",
+         "noOfTotalMeant": "0.00",
+         "srNo": "2"
+        },
+        {
+         "category": "Corporates",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "2(a)"
+        },
+        {
+         "category": "Individuals(Other than RIIs)",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "16000",
+         "noOfTotalMeant": "",
+         "srNo": "2(b)"
+        },
+        {
+         "category": "others",
+         "noOfShareOffered": "",
+         "noOfSharesBid": "0",
+         "noOfTotalMeant": "",
+         "srNo": "2(c)"
+        },
+        {
          "category": "Total",
          "noOfShareOffered": "0.0",
-         "noOfSharesBid": "0.0",
+         "noOfSharesBid": "16000.0",
          "noOfTotalMeant": "0.00",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on null"
+       "updateTime": "Updated as on 07-Dec-2026 17:00:00"
       }
      }
     },
@@ -762,13 +2108,13 @@
    ],
    "registrar": "KFin Technologies Limited",
    "subscription": {
-    "timesSubscribed": 0.05467300881930047,
+    "timesSubscribed": 0.18013622831013543,
     "sharesOffered": 1,
-    "sharesBid": 713186,
+    "sharesBid": 2349800,
     "categories": {
-     "qib": 6.198296353973565,
-     "nii": 0.06985623577300129,
-     "retail": 0.312018862592928
+     "qib": 0.006397527308208429,
+     "nii": 0.28678678140296654,
+     "retail": 0.7598213365912871
     }
    },
    "urls": {
@@ -793,12 +2139,12 @@
       "symbol": "INTEGRIS",
       "category": "Total",
       "noOfSharesOffered": "1.3044572E7",
-      "noOfTime": "0.05467300881930047",
-      "noOfsharesBid": "713186.0",
+      "noOfTime": "0.18013622831013543",
+      "noOfsharesBid": "2349800.0",
       "srNo": null,
       "noOfShareOfferedcons": "1.3044572E7",
-      "noOfSharesBidcons": "1007872.0",
-      "noOfTotalMeantcons": "0.07726370784721799",
+      "noOfSharesBidcons": "2921099.0",
+      "noOfTotalMeantcons": "0.2239321458764611",
       "categorycons": "Total"
      },
      "detail": {
@@ -808,22 +2154,22 @@
        {
         "category": "Qualified Institutional Buyers(QIBs)",
         "noOfSharesOffered": "7001924",
-        "noOfTime": "6.198296353973565E-5",
-        "noOfsharesBid": "434",
+        "noOfTime": "0.006397527308208429",
+        "noOfsharesBid": "44795",
         "srNo": "1"
        },
        {
         "category": "Foreign Institutional Investors(FIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "42222",
         "srNo": "1(a)"
        },
        {
         "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "2139",
         "srNo": "1(b)"
        },
        {
@@ -843,92 +2189,92 @@
        {
         "category": "Non Institutional Investors",
         "noOfSharesOffered": "3625589",
-        "noOfTime": "0.05544037120589234",
-        "noOfsharesBid": "201004",
+        "noOfTime": "0.23676732249573793",
+        "noOfsharesBid": "858421",
         "srNo": "2"
        },
        {
         "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
         "noOfSharesOffered": "2417060",
-        "noOfTime": "0.03969491862014182",
-        "noOfsharesBid": "95945",
+        "noOfTime": "0.21094097788222055",
+        "noOfsharesBid": "509857",
         "srNo": "2.1"
        },
        {
         "category": "Corporates",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "12834",
         "srNo": "2.1(a)"
        },
        {
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "95945",
+        "noOfsharesBid": "492745",
         "srNo": "2.1(b)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "4278",
         "srNo": "2.1(c)"
        },
        {
         "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
         "noOfSharesOffered": "1208529",
-        "noOfTime": "0.08693130243461265",
-        "noOfsharesBid": "105059",
+        "noOfTime": "0.2884200544629049",
+        "noOfsharesBid": "348564",
         "srNo": "2.2"
        },
        {
         "category": "Corporates",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "3906",
+        "noOfsharesBid": "5673",
         "srNo": "2.2(a)"
        },
        {
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "99076",
+        "noOfsharesBid": "335172",
         "srNo": "2.2(b)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "2077",
+        "noOfsharesBid": "7719",
         "srNo": "2.2(c)"
        },
        {
         "category": "Retail Individual Investors(RIIs)",
         "noOfSharesOffered": "2417059",
-        "noOfTime": "0.21172342090118612",
-        "noOfsharesBid": "511748",
+        "noOfTime": "0.5504193319236311",
+        "noOfsharesBid": "1330396",
         "srNo": "3"
        },
        {
         "category": "Cut Off",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "471479",
+        "noOfsharesBid": "1179054",
         "srNo": "3(a)"
        },
        {
         "category": "Price bids",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "40269",
+        "noOfsharesBid": "151342",
         "srNo": "3(b)"
        },
        {
         "category": "Total",
         "noOfSharesOffered": "1.3044572E7",
-        "noOfTime": "0.05467300881930047",
-        "noOfsharesBid": "713186.0",
+        "noOfTime": "0.17122922852509073",
+        "noOfsharesBid": "2233612.0",
         "srNo": null
        }
       ],
@@ -1101,21 +2447,21 @@
         {
          "category": "Qualified Institutional Buyers(QIBs)",
          "noOfShareOffered": "7001924",
-         "noOfSharesBid": "434",
-         "noOfTotalMeant": "6.198296353973565E-5",
+         "noOfSharesBid": "44795",
+         "noOfTotalMeant": "0.006397527308208429",
          "srNo": "1"
         },
         {
          "category": "Foreign Institutional Investors(FIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "42222",
          "noOfTotalMeant": "",
          "srNo": "1(a)"
         },
         {
          "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "2139",
          "noOfTotalMeant": "",
          "srNo": "1(b)"
         },
@@ -1136,98 +2482,98 @@
         {
          "category": "Non Institutional Investors",
          "noOfShareOffered": "3625589",
-         "noOfSharesBid": "253270",
-         "noOfTotalMeant": "0.06985623577300129",
+         "noOfSharesBid": "1039771",
+         "noOfTotalMeant": "0.28678678140296654",
          "srNo": "2"
         },
         {
          "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
          "noOfShareOffered": "2417060",
-         "noOfSharesBid": "119877",
-         "noOfTotalMeant": "0.049596203652371065",
+         "noOfSharesBid": "600470",
+         "noOfTotalMeant": "0.2484299107179797",
          "srNo": "2.1"
         },
         {
          "category": "Corporates",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "12834",
          "noOfTotalMeant": "",
          "srNo": "2.1(a)"
         },
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "119877",
+         "noOfSharesBid": "583358",
          "noOfTotalMeant": "",
          "srNo": "2.1(b)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "4278",
          "noOfTotalMeant": "",
          "srNo": "2.1(c)"
         },
         {
          "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
          "noOfShareOffered": "1208529",
-         "noOfSharesBid": "133393",
-         "noOfTotalMeant": "0.11037633354267874",
+         "noOfSharesBid": "439301",
+         "noOfTotalMeant": "0.3635005862498955",
          "srNo": "2.2"
         },
         {
          "category": "Corporates",
          "noOfShareOffered": "",
-         "noOfSharesBid": "4340",
+         "noOfSharesBid": "6541",
          "noOfTotalMeant": "",
          "srNo": "2.2(a)"
         },
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "126976",
+         "noOfSharesBid": "423305",
          "noOfTotalMeant": "",
          "srNo": "2.2(b)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "2077",
+         "noOfSharesBid": "9455",
          "noOfTotalMeant": "",
          "srNo": "2.2(c)"
         },
         {
          "category": "Retail Individual Investors(RIIs)",
          "noOfShareOffered": "2417059",
-         "noOfSharesBid": "754168",
-         "noOfTotalMeant": "0.312018862592928",
+         "noOfSharesBid": "1836533",
+         "noOfTotalMeant": "0.7598213365912871",
          "srNo": "3"
         },
         {
          "category": "Cut Off",
          "noOfShareOffered": "",
-         "noOfSharesBid": "701437",
+         "noOfSharesBid": "1656361",
          "noOfTotalMeant": "",
          "srNo": "3(a)"
         },
         {
          "category": "Price bids",
          "noOfShareOffered": "",
-         "noOfSharesBid": "52731",
+         "noOfSharesBid": "180172",
          "noOfTotalMeant": "",
          "srNo": "3(b)"
         },
         {
          "category": "Total",
          "noOfShareOffered": "1.3044572E7",
-         "noOfSharesBid": "1007872.0",
-         "noOfTotalMeant": "0.07726370784721799",
+         "noOfSharesBid": "2921099.0",
+         "noOfTotalMeant": "0.2239321458764611",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on 04-Dec-2026 17:00:00"
+       "updateTime": "Updated as on 07-Dec-2026 17:00:00"
       }
      }
     },
@@ -1265,9 +2611,9 @@
    ],
    "registrar": "Mas Services Limited",
    "subscription": {
-    "timesSubscribed": 0.24,
+    "timesSubscribed": 0.43,
     "sharesOffered": 1450800,
-    "sharesBid": 350400,
+    "sharesBid": 616800,
     "categories": {
      "qib": 0.0,
      "nii": 0.0
@@ -1293,9 +2639,9 @@
       "series": "SME",
       "status": "Active",
       "symbol": "SBTAPES",
-      "noOfsharesBid": "350400",
+      "noOfsharesBid": "616800",
       "noOfSharesOffered": "1450800",
-      "noOfTime": "0.24"
+      "noOfTime": "0.43"
      },
      "detail": {
       "companyName": "SBTAPES",
@@ -1333,8 +2679,8 @@
        },
        {
         "category": "Non Institutional Investors",
-        "noOfshareBid": "84000",
-        "noofapplication": "4",
+        "noOfshareBid": "117600",
+        "noofapplication": "9",
         "srNo": "2"
        },
        {
@@ -1345,8 +2691,8 @@
        },
        {
         "category": "Individuals(IND category bidding for more than 2 Lots)",
-        "noOfshareBid": "7200",
-        "noofapplication": "2",
+        "noOfshareBid": "40800",
+        "noofapplication": "7",
         "srNo": "2(b)"
        },
        {
@@ -1357,14 +2703,14 @@
        },
        {
         "category": "Individual Investors (IND category bidding for 2 Lots)",
-        "noOfshareBid": "266400",
-        "noofapplication": "111",
+        "noOfshareBid": "499200",
+        "noofapplication": "208",
         "srNo": "3"
        },
        {
         "category": "Total",
-        "noOfshareBid": "350400",
-        "noofapplication": "115",
+        "noOfshareBid": "616800",
+        "noofapplication": "217",
         "srNo": null
        }
       ],
@@ -1537,7 +2883,7 @@
         {
          "category": "Non Institutional Investors",
          "noOfShareOffered": "0",
-         "noOfSharesBid": "84000",
+         "noOfSharesBid": "117600",
          "noOfTotalMeant": "0.00",
          "srNo": "2"
         },
@@ -1551,7 +2897,7 @@
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "7200",
+         "noOfSharesBid": "40800",
          "noOfTotalMeant": "",
          "srNo": "2(b)"
         },
@@ -1565,14 +2911,14 @@
         {
          "category": "Total",
          "noOfShareOffered": "0.0",
-         "noOfSharesBid": "84000.0",
+         "noOfSharesBid": "117600.0",
          "noOfTotalMeant": "0.00",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on 04-Dec-2026 17:00:00"
+       "updateTime": "Updated as on 07-Dec-2026 17:00:00"
       }
      }
     },
@@ -1611,14 +2957,14 @@
    ],
    "registrar": "MUFG Intime India Private Limited",
    "subscription": {
-    "timesSubscribed": 0.08407593246315648,
+    "timesSubscribed": 0.3582194766301126,
     "sharesOffered": 4969258,
-    "sharesBid": 417795,
+    "sharesBid": 1780085,
     "categories": {
-     "qib": 0.0,
-     "nii": 0.10633782663797493,
-     "retail": 0.5738908896297205,
-     "employee": 0.9152435167615434
+     "qib": 5.983639762587014,
+     "nii": 0.6600638502677771,
+     "retail": 1.8209668967208912,
+     "employee": 1.586337760910816
     }
    },
    "urls": {
@@ -1643,12 +2989,12 @@
       "symbol": "TMCINDIA",
       "category": "Total",
       "noOfSharesOffered": "4969258.0",
-      "noOfTime": "0.08407593246315648",
-      "noOfsharesBid": "417795.0",
+      "noOfTime": "0.3582194766301126",
+      "noOfsharesBid": "1780085.0",
       "srNo": null,
       "noOfShareOfferedcons": "4969258.0",
-      "noOfSharesBidcons": "691058.0",
-      "noOfTotalMeantcons": "0.13906663731285435",
+      "noOfSharesBidcons": "2580508.0",
+      "noOfTotalMeantcons": "0.5192944298726289",
       "categorycons": "Total"
      },
      "detail": {
@@ -1693,113 +3039,113 @@
        {
         "category": "Non Institutional Investors",
         "noOfSharesOffered": "1345335",
-        "noOfTime": "0.06029799269326971",
-        "noOfsharesBid": "81121",
+        "noOfTime": "0.3950740893532094",
+        "noOfsharesBid": "531507",
         "srNo": "2"
        },
        {
         "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
         "noOfSharesOffered": "896890",
-        "noOfTime": "0.04095374014650626",
-        "noOfsharesBid": "36731",
+        "noOfTime": "0.3303482032356253",
+        "noOfsharesBid": "296286",
         "srNo": "2.1"
        },
        {
         "category": "Corporates",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "32200",
         "srNo": "2.1(a)"
        },
        {
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "36731",
+        "noOfsharesBid": "245318",
         "srNo": "2.1(b)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "18768",
         "srNo": "2.1(c)"
        },
        {
         "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
         "noOfSharesOffered": "448445",
-        "noOfTime": "0.09898649778679659",
-        "noOfsharesBid": "44390",
+        "noOfTime": "0.5245258615883777",
+        "noOfsharesBid": "235221",
         "srNo": "2.2"
        },
        {
         "category": "Corporates",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "1334",
+        "noOfsharesBid": "3335",
         "srNo": "2.2(a)"
        },
        {
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "42734",
+        "noOfsharesBid": "227378",
         "srNo": "2.2(b)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "322",
+        "noOfsharesBid": "4508",
         "srNo": "2.2(c)"
        },
        {
         "category": "Retail Individual Investors(RIIs)",
         "noOfSharesOffered": "896890",
-        "noOfTime": "0.3504019444970955",
-        "noOfsharesBid": "314272",
+        "noOfTime": "1.1957620220985852",
+        "noOfsharesBid": "1072467",
         "srNo": "3"
        },
        {
         "category": "Cut Off",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "290352",
+        "noOfsharesBid": "960227",
         "srNo": "3(a)"
        },
        {
         "category": "Price bids",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "23920",
+        "noOfsharesBid": "112240",
         "srNo": "3(b)"
        },
        {
         "category": "Employees",
         "noOfSharesOffered": "36363",
-        "noOfTime": "0.6160657811511702",
-        "noOfsharesBid": "22402",
+        "noOfTime": "1.006325110689437",
+        "noOfsharesBid": "36593",
         "srNo": "4"
        },
        {
         "category": "Cut Off",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "16514",
+        "noOfsharesBid": "28037",
         "srNo": "4(a)"
        },
        {
         "category": "Price Bids",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "5888",
+        "noOfsharesBid": "8556",
         "srNo": "4(b)"
        },
        {
         "category": "Total",
         "noOfSharesOffered": "4969258.0",
-        "noOfTime": "0.08407593246315648",
-        "noOfsharesBid": "417795.0",
+        "noOfTime": "0.33014325277536405",
+        "noOfsharesBid": "1640567.0",
         "srNo": null
        }
       ],
@@ -1976,8 +3322,8 @@
         {
          "category": "Qualified Institutional Buyers(QIBs)",
          "noOfShareOffered": "2690670",
-         "noOfSharesBid": "0",
-         "noOfTotalMeant": "0.0",
+         "noOfSharesBid": "1610",
+         "noOfTotalMeant": "5.983639762587014E-4",
          "srNo": "1"
         },
         {
@@ -2004,126 +3350,126 @@
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "1610",
          "noOfTotalMeant": "",
          "srNo": "1(d)"
         },
         {
          "category": "Non Institutional Investors",
          "noOfShareOffered": "1345335",
-         "noOfSharesBid": "143060",
-         "noOfTotalMeant": "0.10633782663797493",
+         "noOfSharesBid": "888007",
+         "noOfTotalMeant": "0.6600638502677771",
          "srNo": "2"
         },
         {
          "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
          "noOfShareOffered": "896890",
-         "noOfSharesBid": "77510",
-         "noOfTotalMeant": "0.08642085428536386",
+         "noOfSharesBid": "511658",
+         "noOfTotalMeant": "0.5704802149650459",
          "srNo": "2.1"
         },
         {
          "category": "Corporates",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "40020",
          "noOfTotalMeant": "",
          "srNo": "2.1(a)"
         },
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "77510",
+         "noOfSharesBid": "452870",
          "noOfTotalMeant": "",
          "srNo": "2.1(b)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "18768",
          "noOfTotalMeant": "",
          "srNo": "2.1(c)"
         },
         {
          "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
          "noOfShareOffered": "448445",
-         "noOfSharesBid": "65550",
-         "noOfTotalMeant": "0.14617177134319706",
+         "noOfSharesBid": "376349",
+         "noOfTotalMeant": "0.8392311208732397",
          "srNo": "2.2"
         },
         {
          "category": "Corporates",
          "noOfShareOffered": "",
-         "noOfSharesBid": "1656",
+         "noOfSharesBid": "7222",
          "noOfTotalMeant": "",
          "srNo": "2.2(a)"
         },
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "63572",
+         "noOfSharesBid": "363193",
          "noOfTotalMeant": "",
          "srNo": "2.2(b)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "322",
+         "noOfSharesBid": "5934",
          "noOfTotalMeant": "",
          "srNo": "2.2(c)"
         },
         {
          "category": "Retail Individual Investors(RIIs)",
          "noOfShareOffered": "896890",
-         "noOfSharesBid": "514717",
-         "noOfTotalMeant": "0.5738908896297205",
+         "noOfSharesBid": "1633207",
+         "noOfTotalMeant": "1.8209668967208912",
          "srNo": "3"
         },
         {
          "category": "Cut Off",
          "noOfShareOffered": "",
-         "noOfSharesBid": "478768",
+         "noOfSharesBid": "1461236",
          "noOfTotalMeant": "",
          "srNo": "3(a)"
         },
         {
          "category": "Price bids",
          "noOfShareOffered": "",
-         "noOfSharesBid": "35949",
+         "noOfSharesBid": "171971",
          "noOfTotalMeant": "",
          "srNo": "3(b)"
         },
         {
          "category": "Employees",
          "noOfShareOffered": "36363",
-         "noOfSharesBid": "33281",
-         "noOfTotalMeant": "0.9152435167615434",
+         "noOfSharesBid": "57684",
+         "noOfTotalMeant": "1.586337760910816",
          "srNo": "4"
         },
         {
          "category": "Cut Off",
          "noOfShareOffered": "",
-         "noOfSharesBid": "25415",
+         "noOfSharesBid": "44620",
          "noOfTotalMeant": "",
          "srNo": "4(a)"
         },
         {
          "category": "Price Bids",
          "noOfShareOffered": "",
-         "noOfSharesBid": "7866",
+         "noOfSharesBid": "13064",
          "noOfTotalMeant": "",
          "srNo": "4(b)"
         },
         {
          "category": "Total",
          "noOfShareOffered": "4969258.0",
-         "noOfSharesBid": "691058.0",
-         "noOfTotalMeant": "0.13906663731285435",
+         "noOfSharesBid": "2580508.0",
+         "noOfTotalMeant": "0.5192944298726289",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on 04-Dec-2026 17:00:00"
+       "updateTime": "Updated as on 07-Dec-2026 17:00:00"
       }
      }
     },
@@ -2163,13 +3509,13 @@
    ],
    "registrar": "MUFG Intime India Private Limited",
    "subscription": {
-    "timesSubscribed": 0.011370776628701337,
+    "timesSubscribed": 0.0887867461524655,
     "sharesOffered": 2,
-    "sharesBid": 236810,
+    "sharesBid": 1849090,
     "categories": {
-     "qib": 0.2439390574240984,
-     "nii": 0.005252760141911674,
-     "retail": 0.09086827691478855
+     "qib": 0.39484740103715377,
+     "nii": 0.01934991129199941,
+     "retail": 0.24149232288767172
     }
    },
    "urls": {
@@ -2194,12 +3540,12 @@
       "symbol": "TRAVELPLUS",
       "category": "Total",
       "noOfSharesOffered": "2.0826194E7",
-      "noOfTime": "0.011370776628701337",
-      "noOfsharesBid": "236810.0",
+      "noOfTime": "0.0887867461524655",
+      "noOfsharesBid": "1849090.0",
       "srNo": null,
       "noOfShareOfferedcons": "2.0826194E7",
-      "noOfSharesBidcons": "3145000.0",
-      "noOfTotalMeantcons": "0.1510117499145547",
+      "noOfSharesBidcons": "5509700.0",
+      "noOfTotalMeantcons": "0.2645562602557145",
       "categorycons": "Total"
      },
      "detail": {
@@ -2209,15 +3555,15 @@
        {
         "category": "Qualified Institutional Buyers(QIBs)",
         "noOfSharesOffered": "11359743",
-        "noOfTime": "0.0",
-        "noOfsharesBid": "0",
+        "noOfTime": "0.10061055078446757",
+        "noOfsharesBid": "1142910",
         "srNo": "1"
        },
        {
         "category": "Foreign Institutional Investors(FIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "1142910",
         "srNo": "1(a)"
        },
        {
@@ -2244,15 +3590,15 @@
        {
         "category": "Non Institutional Investors",
         "noOfSharesOffered": "5679871",
-        "noOfTime": "0.004414712939783316",
-        "noOfsharesBid": "25075",
+        "noOfTime": "0.015982757354876545",
+        "noOfsharesBid": "90780",
         "srNo": "2"
        },
        {
         "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
         "noOfSharesOffered": "3786581",
-        "noOfTime": "0.0046242243332441585",
-        "noOfsharesBid": "17510",
+        "noOfTime": "0.007722005682698984",
+        "noOfsharesBid": "29240",
         "srNo": "2.1"
        },
        {
@@ -2266,7 +3612,7 @@
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "17510",
+        "noOfsharesBid": "29240",
         "srNo": "2.1(b)"
        },
        {
@@ -2279,8 +3625,8 @@
        {
         "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
         "noOfSharesOffered": "1893290",
-        "noOfTime": "0.00399569004220167",
-        "noOfsharesBid": "7565",
+        "noOfTime": "0.0325042650624046",
+        "noOfsharesBid": "61540",
         "srNo": "2.2"
        },
        {
@@ -2294,42 +3640,42 @@
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "7565",
+        "noOfsharesBid": "60350",
         "srNo": "2.2(b)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "0",
+        "noOfsharesBid": "1190",
         "srNo": "2.2(c)"
        },
        {
         "category": "Retail Individual Investors(RIIs)",
         "noOfSharesOffered": "3786580",
-        "noOfTime": "0.05591721289395708",
-        "noOfsharesBid": "211735",
+        "noOfTime": "0.16252132531202299",
+        "noOfsharesBid": "615400",
         "srNo": "3"
        },
        {
         "category": "Cut Off",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "195075",
+        "noOfsharesBid": "558365",
         "srNo": "3(a)"
        },
        {
         "category": "Price bids",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "16660",
+        "noOfsharesBid": "57035",
         "srNo": "3(b)"
        },
        {
         "category": "Total",
         "noOfSharesOffered": "2.0826194E7",
-        "noOfTime": "0.011370776628701337",
-        "noOfsharesBid": "236810.0",
+        "noOfTime": "0.0887867461524655",
+        "noOfsharesBid": "1849090.0",
         "srNo": null
        }
       ],
@@ -2498,14 +3844,14 @@
         {
          "category": "Qualified Institutional Buyers(QIBs)",
          "noOfShareOffered": "11359743",
-         "noOfSharesBid": "2771085",
-         "noOfTotalMeant": "0.2439390574240984",
+         "noOfSharesBid": "4485365",
+         "noOfTotalMeant": "0.39484740103715377",
          "srNo": "1"
         },
         {
          "category": "Foreign Institutional Investors(FIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "374340",
+         "noOfSharesBid": "1517250",
          "noOfTotalMeant": "",
          "srNo": "1(a)"
         },
@@ -2519,7 +3865,7 @@
         {
          "category": "Mutual funds",
          "noOfShareOffered": "",
-         "noOfSharesBid": "1562895",
+         "noOfSharesBid": "2134265",
          "noOfTotalMeant": "",
          "srNo": "1(c)"
         },
@@ -2533,15 +3879,15 @@
         {
          "category": "Non Institutional Investors",
          "noOfShareOffered": "5679871",
-         "noOfSharesBid": "29835",
-         "noOfTotalMeant": "0.005252760141911674",
+         "noOfSharesBid": "109905",
+         "noOfTotalMeant": "0.01934991129199941",
          "srNo": "2"
         },
         {
          "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
          "noOfShareOffered": "3786581",
-         "noOfSharesBid": "17510",
-         "noOfTotalMeant": "0.0046242243332441585",
+         "noOfSharesBid": "29240",
+         "noOfTotalMeant": "0.007722005682698984",
          "srNo": "2.1"
         },
         {
@@ -2554,7 +3900,7 @@
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "17510",
+         "noOfSharesBid": "29240",
          "noOfTotalMeant": "",
          "srNo": "2.1(b)"
         },
@@ -2568,63 +3914,755 @@
         {
          "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
          "noOfShareOffered": "1893290",
-         "noOfSharesBid": "12325",
-         "noOfTotalMeant": "0.00650983209122744",
+         "noOfSharesBid": "80665",
+         "noOfTotalMeant": "0.04260572865224028",
          "srNo": "2.2"
         },
         {
          "category": "Corporates",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "1785",
          "noOfTotalMeant": "",
          "srNo": "2.2(a)"
         },
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "12325",
+         "noOfSharesBid": "77690",
          "noOfTotalMeant": "",
          "srNo": "2.2(b)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "0",
+         "noOfSharesBid": "1190",
          "noOfTotalMeant": "",
          "srNo": "2.2(c)"
         },
         {
          "category": "Retail Individual Investors(RIIs)",
          "noOfShareOffered": "3786580",
-         "noOfSharesBid": "344080",
-         "noOfTotalMeant": "0.09086827691478855",
+         "noOfSharesBid": "914430",
+         "noOfTotalMeant": "0.24149232288767172",
          "srNo": "3"
         },
         {
          "category": "Cut Off",
          "noOfShareOffered": "",
-         "noOfSharesBid": "319090",
+         "noOfSharesBid": "839545",
          "noOfTotalMeant": "",
          "srNo": "3(a)"
         },
         {
          "category": "Price bids",
          "noOfShareOffered": "",
-         "noOfSharesBid": "24990",
+         "noOfSharesBid": "74885",
          "noOfTotalMeant": "",
          "srNo": "3(b)"
         },
         {
          "category": "Total",
          "noOfShareOffered": "2.0826194E7",
-         "noOfSharesBid": "3145000.0",
-         "noOfTotalMeant": "0.1510117499145547",
+         "noOfSharesBid": "5509700.0",
+         "noOfTotalMeant": "0.2645562602557145",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on 04-Dec-2026 17:00:00"
+       "updateTime": "Updated as on 07-Dec-2026 17:00:00"
+      }
+     }
+    },
+    "bse": {}
+   }
+  },
+  {
+   "id": "aditya-creative-ornaments",
+   "companyName": "Aditya Creative Ornaments Limited",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": "ACOL",
+   "bseScripCode": null,
+   "series": "SME",
+   "status": "upcoming",
+   "issueType": "Book Building",
+   "issueStartDate": "2026-12-09",
+   "issueEndDate": "2026-12-11",
+   "listingDate": null,
+   "priceBand": {
+    "min": 101.0,
+    "max": 106.0,
+    "currency": "INR"
+   },
+   "issuePrice": null,
+   "faceValue": 10.0,
+   "lotSize": 1200,
+   "issueSize": {
+    "shares": 5196000,
+    "amount": null
+   },
+   "leadManagers": [
+    "SVK Finvalue Advisors Private Limited"
+   ],
+   "registrar": "Integrated Registry Management Services Private Limited",
+   "subscription": {
+    "timesSubscribed": 0.0,
+    "sharesOffered": null,
+    "sharesBid": null,
+    "categories": null
+   },
+   "urls": {
+    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=ACOL&series=SME&type=Upcoming",
+    "bse": null
+   },
+   "raw": {
+    "nse": {
+     "list": {
+      "companyName": "Aditya Creative Ornaments Limited",
+      "issueEndDate": "11-Dec-2026",
+      "issuePrice": "Rs.101 to Rs.106",
+      "issueSize": "5196000",
+      "issueStartDate": "09-Dec-2026",
+      "issueType": "Fresh Issue",
+      "oldSymbol": null,
+      "orderEndDate": "2026-12-11 00:00:00",
+      "orderStartDate": "2026-12-09 00:00:00",
+      "segment": null,
+      "series": "SME",
+      "status": "Forthcoming",
+      "symbol": "ACOL"
+     },
+     "detail": {
+      "companyName": "ACOL",
+      "metaInfo": {},
+      "bidDetails": [
+       {
+        "category": "Total",
+        "noOfshareBid": "0",
+        "noofapplication": "0",
+        "srNo": null
+       }
+      ],
+      "issueInfo": {
+       "dataList": [
+        {
+         "title": null,
+         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall, at all times, maintain the electronic records relating to such forms for a minimum period of three years.\""
+        },
+        {
+         "title": "Symbol",
+         "value": "ACOL"
+        },
+        {
+         "title": "Issue Period",
+         "value": "09-Dec-2026 to 11-Dec-2026"
+        },
+        {
+         "title": "Cut-off time for UPI Mandate Confirmation",
+         "value": "11-Dec-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate."
+        },
+        {
+         "title": "Issue Size",
+         "value": "\"Initial Public Offer comprising of fresh issue of up to 51,96,000 Equity Shares (including Market Maker portion of 2,64,000 Equity Shares)\""
+        },
+        {
+         "title": "Issue Type",
+         "value": "Book Building"
+        },
+        {
+         "title": "Price Range",
+         "value": "Rs. 101 to Rs. 106 per equity share"
+        },
+        {
+         "title": "Lot Size",
+         "value": "1200 Equity Shares"
+        },
+        {
+         "title": "Face Value",
+         "value": "Rs.10 per Equity Share"
+        },
+        {
+         "title": "Tick Size",
+         "value": "Re.1"
+        },
+        {
+         "title": "IPO Market Timings",
+         "value": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)"
+        },
+        {
+         "title": "Book Running Lead Managers",
+         "value": "SVK Finvalue Advisors Private Limited "
+        },
+        {
+         "title": "Sponsor Bank",
+         "value": "Kotak Mahindra Bank Limited"
+        },
+        {
+         "title": "Categories",
+         "value": "\"FI, IC, MF, FII, OTH, CO, IND and NOH\""
+        },
+        {
+         "title": "Sub-Categories applicable for UPI",
+         "value": "\"IND (Up to Rs. 5,00,000)\""
+        },
+        {
+         "title": "Name of the Registrar",
+         "value": "Integrated Registry Management Services Private Limited"
+        },
+        {
+         "title": "Address of the Registrar",
+         "value": "\"No. 30, Ramana Residency, 4th Cross, Sampige Road, Malleswaram, Bengaluru - 560003, Karnataka\""
+        },
+        {
+         "title": "Contact person name number and Email id",
+         "value": "\"Mr. S Giridhar,+91 080-23460815/816/817/818, smeipo@integratedindia.in \""
+        },
+        {
+         "title": "e-form link",
+         "value": "https://bidcollection.nseindia.com/asba"
+        },
+        {
+         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
+         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
+        },
+        {
+         "title": "Red Herring Prospectus",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_ACOL.zip"
+        },
+        {
+         "title": "Ratios / Basis of Issue Price",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ACOL.zip"
+        },
+        {
+         "title": "Sample Application Forms",
+         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_ACOL.zip"
+        },
+        {
+         "title": "Security Parameters ",
+         "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_ACOL.zip"
+        },
+        {
+         "title": "Processing of ASBA Applications",
+         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
+        },
+        {
+         "title": "List of mobile applications accepting UPI as Payment Option",
+         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
+        },
+        {
+         "title": "Video link  for UPI based ASBA process",
+         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
+        },
+        {
+         "title": "Video link  for BHIM UPI Registration",
+         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
+        }
+       ],
+       "heading": "Aditya Creative Ornaments Limited",
+       "symbol": "ACOL"
+      },
+      "activeCat": {
+       "dataList": [
+        {
+         "category": "Category",
+         "noOfShareOffered": "No.of shares offered/reserved",
+         "noOfSharesBid": "No. of shares bid for",
+         "noOfTotalMeant": "No. of times of total meant for the category",
+         "srNo": "Sr.No."
+        },
+        {
+         "category": "Total",
+         "noOfShareOffered": "0.0",
+         "noOfSharesBid": "0.0",
+         "noOfTotalMeant": "0.00",
+         "srNo": null
+        }
+       ],
+       "heading": null,
+       "symbol": null,
+       "updateTime": "Updated as on null"
+      }
+     }
+    },
+    "bse": {}
+   }
+  },
+  {
+   "id": "incred-holdings",
+   "companyName": "InCred Holdings Limited",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": "INCRDFIN",
+   "bseScripCode": null,
+   "series": "EQ",
+   "status": "upcoming",
+   "issueType": "Book Building",
+   "issueStartDate": "2026-12-09",
+   "issueEndDate": "2026-12-11",
+   "listingDate": null,
+   "priceBand": {
+    "min": 123.0,
+    "max": 130.0,
+    "currency": "INR"
+   },
+   "issuePrice": null,
+   "faceValue": 10.0,
+   "lotSize": 115,
+   "issueSize": {
+    "shares": 118298064,
+    "amount": null
+   },
+   "leadManagers": [
+    "IIFL Capital Services Limited",
+    "InCred Capital Financial Services Limited",
+    "Kotak Mahindra Capital Company Limited",
+    "Nomura Financial Advisory",
+    "Securities (India) Private Limited",
+    "UBS Securities India Private Limited"
+   ],
+   "registrar": "MUFG Intime India Private Limited",
+   "subscription": {
+    "timesSubscribed": 0.0,
+    "sharesOffered": null,
+    "sharesBid": null,
+    "categories": null
+   },
+   "urls": {
+    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=INCRDFIN&series=EQ&type=Upcoming",
+    "bse": null
+   },
+   "raw": {
+    "nse": {
+     "list": {
+      "companyName": "InCred Holdings Limited",
+      "issueEndDate": "11-Dec-2026",
+      "issuePrice": "Rs.123 to Rs.130",
+      "issueSize": "118298064",
+      "issueStartDate": "09-Dec-2026",
+      "issueType": "Offer for Sale + Fresh Issue",
+      "oldSymbol": null,
+      "orderEndDate": "2026-12-11 00:00:00",
+      "orderStartDate": "2026-12-09 00:00:00",
+      "segment": null,
+      "series": "Equity",
+      "status": "Forthcoming",
+      "symbol": "INCRDFIN"
+     },
+     "detail": {
+      "companyName": "INCRDFIN",
+      "metaInfo": {},
+      "bidDetails": [
+       {
+        "category": "Total",
+        "noOfSharesOffered": "0.0",
+        "noOfTime": "0.00",
+        "noOfsharesBid": "0.0",
+        "srNo": null
+       }
+      ],
+      "issueInfo": {
+       "dataList": [
+        {
+         "title": "InCred Holdings Limited",
+         "value": ""
+        },
+        {
+         "title": null,
+         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 28 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall at all times maintain the electronic records relating to such forms for a minimum period of three years.\""
+        },
+        {
+         "title": "Symbol",
+         "value": "INCRDFIN"
+        },
+        {
+         "title": "Issue Period",
+         "value": "09-Dec-2026 to 11-Dec-2026"
+        },
+        {
+         "title": "Cut-off time for UPI Mandate Confirmation",
+         "value": "\"11-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.\""
+        },
+        {
+         "title": "Issue Size",
+         "value": "\"Initial Public offer comprising of Fresh issue aggregating up to Rs. 7,500 million and Offer for Sale of up to 57,234,563 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 100 million)\""
+        },
+        {
+         "title": "Issue Type",
+         "value": "Book Building"
+        },
+        {
+         "title": "Price Range",
+         "value": "Rs. 123 to Rs. 130 per Equity Share"
+        },
+        {
+         "title": "Discount",
+         "value": "Rs. 12 per equity share to Eligible Employees"
+        },
+        {
+         "title": "Face Value",
+         "value": "Rs. 10 per Equity Share"
+        },
+        {
+         "title": "Tick Size",
+         "value": "Re. 1"
+        },
+        {
+         "title": "Bid Lot",
+         "value": "115 Equity Shares and in multiples thereof"
+        },
+        {
+         "title": "Minimum Order Quantity",
+         "value": "115 Equity Shares"
+        },
+        {
+         "title": "Maximum Subscription Amount for Retail Investor",
+         "value": "\"Rs. 2,00,000\""
+        },
+        {
+         "title": "Maximum Subscription Amount for Employee",
+         "value": "\"Rs. 5,00,000\""
+        },
+        {
+         "title": "IPO Market Timings",
+         "value": "10.00 a.m. to 5.00 p.m."
+        },
+        {
+         "title": "Book Running Lead Managers",
+         "value": "\"IIFL Capital Services Limited, InCred Capital Financial Services Limited, Kotak Mahindra Capital Company Limited, Nomura Financial Advisory and Securities (India) Private Limited and UBS Securities India Private Limited\""
+        },
+        {
+         "title": "Sponsor Bank",
+         "value": "\"Kotak Mahindra Bank Limited, Axis Bank Limited and ICICI Bank Limited\""
+        },
+        {
+         "title": "Categories",
+         "value": "\"FI, IC, MF, FII, OTH, CO, IND, NOH and EMP\""
+        },
+        {
+         "title": "Sub-Categories applicable for UPI",
+         "value": "IND and EMP (upto 5 Lakhs)"
+        },
+        {
+         "title": "Name of the Registrar",
+         "value": "MUFG Intime India Private Limited"
+        },
+        {
+         "title": "Address of the Registrar",
+         "value": "\"C 101, Embassy 247, LBS Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India\""
+        },
+        {
+         "title": "Contact person name number and Email id",
+         "value": "\"Shanti Gopalkrishnan, +91 81081 14949, incredholdings.ipo@in.mpms.mufg.com\""
+        },
+        {
+         "title": "e-form link",
+         "value": "https://bidcollection.nseindia.com/asba/"
+        },
+        {
+         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
+         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
+        },
+        {
+         "title": "Ratios / Basis of Issue Price",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INCRDFIN.zip"
+        },
+        {
+         "title": "Red Herring Prospectus",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_INCRDFIN.zip"
+        },
+        {
+         "title": "Bidding Centers",
+         "value": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_INCRDFIN.zip"
+        },
+        {
+         "title": "Sample Application Forms",
+         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_INCRDFIN.zip"
+        },
+        {
+         "title": "Security Parameters (Pre Anchor)",
+         "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_INCRDFIN.zip"
+        },
+        {
+         "title": "Processing of ASBA Applications",
+         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
+        },
+        {
+         "title": "Remark",
+         "value": "\"The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO only.\""
+        },
+        {
+         "title": "List of mobile applications accepting UPI as Payment Option",
+         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
+        },
+        {
+         "title": "Video link  for UPI based ASBA process",
+         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
+        },
+        {
+         "title": "Video link  for BHIM UPI Registration",
+         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
+        }
+       ],
+       "symbol": "INCRDFIN"
+      },
+      "activeCat": {
+       "dataList": [
+        {
+         "category": "Category",
+         "noOfShareOffered": "No.of shares offered/reserved",
+         "noOfSharesBid": "No. of shares bid for",
+         "noOfTotalMeant": "No. of times of total meant for the category",
+         "srNo": "Sr.No."
+        },
+        {
+         "category": "Total",
+         "noOfShareOffered": "0.0",
+         "noOfSharesBid": "0.0",
+         "noOfTotalMeant": "0.00",
+         "srNo": null
+        }
+       ],
+       "heading": null,
+       "symbol": null,
+       "updateTime": "Updated as on null"
+      }
+     }
+    },
+    "bse": {}
+   }
+  },
+  {
+   "id": "veritas-finance",
+   "companyName": "Veritas Finance Limited",
+   "exchanges": [
+    "NSE"
+   ],
+   "symbol": "VERITASFIN",
+   "bseScripCode": null,
+   "series": "EQ",
+   "status": "upcoming",
+   "issueType": "Book Building",
+   "issueStartDate": "2026-12-09",
+   "issueEndDate": "2026-12-11",
+   "listingDate": null,
+   "priceBand": {
+    "min": 333.0,
+    "max": 351.0,
+    "currency": "INR"
+   },
+   "issuePrice": null,
+   "faceValue": 10.0,
+   "lotSize": 42,
+   "issueSize": {
+    "shares": 35105993,
+    "amount": null
+   },
+   "leadManagers": [
+    "ICICI Securities Limited",
+    "IIFL Capital Services Limited",
+    "JM Financial Limited",
+    "SBI Capital Markets Limited"
+   ],
+   "registrar": "KFin Technologies Limited",
+   "subscription": {
+    "timesSubscribed": 0.0,
+    "sharesOffered": null,
+    "sharesBid": null,
+    "categories": null
+   },
+   "urls": {
+    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=VERITASFIN&series=EQ&type=Upcoming",
+    "bse": null
+   },
+   "raw": {
+    "nse": {
+     "list": {
+      "companyName": "Veritas Finance Limited",
+      "issueEndDate": "11-Dec-2026",
+      "issuePrice": "Rs.333 to Rs.351",
+      "issueSize": "35105993",
+      "issueStartDate": "09-Dec-2026",
+      "issueType": "Offer for Sale + Fresh Issue",
+      "oldSymbol": null,
+      "orderEndDate": "2026-12-11 00:00:00",
+      "orderStartDate": "2026-12-09 00:00:00",
+      "segment": null,
+      "series": "Equity",
+      "status": "Forthcoming",
+      "symbol": "VERITASFIN"
+     },
+     "detail": {
+      "companyName": "VERITASFIN",
+      "metaInfo": {},
+      "bidDetails": [
+       {
+        "category": "Total",
+        "noOfSharesOffered": "0.0",
+        "noOfTime": "0.00",
+        "noOfsharesBid": "0.0",
+        "srNo": null
+       }
+      ],
+      "issueInfo": {
+       "dataList": [
+        {
+         "title": "Veritas Finance Limited",
+         "value": ""
+        },
+        {
+         "title": null,
+         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 28 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall at all times maintain the electronic records relating to such forms for a minimum period of three years.\""
+        },
+        {
+         "title": "Symbol",
+         "value": "VERITASFIN"
+        },
+        {
+         "title": "Issue Period",
+         "value": "09-Dec-2026 to 11-Dec-2026"
+        },
+        {
+         "title": "Cut-off time for UPI Mandate Confirmation",
+         "value": "\"11-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.\""
+        },
+        {
+         "title": "Issue Size",
+         "value": "\"Initial Public offer comprising of Fresh issue aggregating up to Rs. 9,000 million and Offer for Sale of up to 8,078,966 Equity Shares\""
+        },
+        {
+         "title": "Issue Type",
+         "value": "Book Building"
+        },
+        {
+         "title": "Price Range",
+         "value": "Rs. 333 to Rs. 351 per Equity Share"
+        },
+        {
+         "title": "Discount",
+         "value": "NA"
+        },
+        {
+         "title": "Face Value",
+         "value": "Rs. 10 per Equity Share"
+        },
+        {
+         "title": "Tick Size",
+         "value": "Re. 1"
+        },
+        {
+         "title": "Bid Lot",
+         "value": "42 Equity Shares and in multiples thereof"
+        },
+        {
+         "title": "Minimum Order Quantity",
+         "value": "42 Equity Shares"
+        },
+        {
+         "title": "Maximum Subscription Amount for Retail Investor",
+         "value": "\"Rs. 2,00,000\""
+        },
+        {
+         "title": "IPO Market Timings",
+         "value": "10.00 a.m. to 5.00 p.m."
+        },
+        {
+         "title": "Book Running Lead Managers",
+         "value": "\"ICICI Securities Limited, IIFL Capital Services Limited, JM Financial Limited and SBI Capital Markets Limited\""
+        },
+        {
+         "title": "Sponsor Bank",
+         "value": "Kotak Mahindra Bank Limited and Axis Bank Limited"
+        },
+        {
+         "title": "Categories",
+         "value": "\"FI, IC, MF, FII, OTH, CO, IND, NOH\""
+        },
+        {
+         "title": "Sub-Categories applicable for UPI",
+         "value": "IND (upto 5 Lakhs)"
+        },
+        {
+         "title": "Name of the Registrar",
+         "value": "KFin Technologies Limited"
+        },
+        {
+         "title": "Address of the Registrar",
+         "value": "\"301, The Centrium, 3rd Floor, Lal Bahadur Shastri Road, Nav Pada, Kurla (west), Kurla, Mumbai 400 070 Maharashtra, India\""
+        },
+        {
+         "title": "Contact person name number and Email id",
+         "value": "\"Williams R, +91 406716 2222, veritas.ipo@kfintech.com \""
+        },
+        {
+         "title": "e-form link",
+         "value": "https://bidcollection.nseindia.com/asba"
+        },
+        {
+         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
+         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
+        },
+        {
+         "title": "Ratios / Basis of Issue Price",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_VERITASFIN.zip"
+        },
+        {
+         "title": "Red Herring Prospectus",
+         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip"
+        },
+        {
+         "title": "Sample Application Forms",
+         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_VERITASFIN.zip"
+        },
+        {
+         "title": "Security Parameters (Pre Anchor)",
+         "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_VERITASFIN.zip"
+        },
+        {
+         "title": "Processing of ASBA Applications",
+         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
+        },
+        {
+         "title": "Remark",
+         "value": "\"The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO only.\""
+        },
+        {
+         "title": "List of mobile applications accepting UPI as Payment Option",
+         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
+        },
+        {
+         "title": "Video link  for UPI based ASBA process",
+         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
+        },
+        {
+         "title": "Video link  for BHIM UPI Registration",
+         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
+        }
+       ],
+       "symbol": "VERITASFIN"
+      },
+      "activeCat": {
+       "dataList": [
+        {
+         "category": "Category",
+         "noOfShareOffered": "No.of shares offered/reserved",
+         "noOfSharesBid": "No. of shares bid for",
+         "noOfTotalMeant": "No. of times of total meant for the category",
+         "srNo": "Sr.No."
+        },
+        {
+         "category": "Total",
+         "noOfShareOffered": "0.0",
+         "noOfSharesBid": "0.0",
+         "noOfTotalMeant": "0.00",
+         "srNo": null
+        }
+       ],
+       "heading": null,
+       "symbol": null,
+       "updateTime": "Updated as on null"
       }
      }
     },
@@ -2640,7 +4678,7 @@
    "symbol": "ENCUBE",
    "bseScripCode": null,
    "series": "EQ",
-   "status": "open",
+   "status": "closed",
    "issueType": "Book Building",
    "issueStartDate": "2026-12-03",
    "issueEndDate": "2026-12-07",
@@ -2664,45 +4702,35 @@
    ],
    "registrar": "MUFG Intime India Private Limited",
    "subscription": {
-    "timesSubscribed": 1.6198099379792112,
-    "sharesOffered": 3,
-    "sharesBid": 5,
+    "timesSubscribed": 81.83846769322996,
+    "sharesOffered": null,
+    "sharesBid": null,
     "categories": {
-     "qib": 1.4044512530506674,
-     "nii": 5.397977793527049,
-     "retail": 1.3447909284195605,
-     "employee": 1.4112960853538605
+     "qib": 226.36091885620584,
+     "nii": 63.05511575714623,
+     "retail": 7.983177331173433,
+     "employee": 5.9236456512972175
     }
    },
    "urls": {
-    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=ENCUBE&series=EQ&type=Active",
+    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=ENCUBE&series=EQ&type=Past",
     "bse": null
    },
    "raw": {
     "nse": {
      "list": {
-      "companyName": "Encube Ethicals Limited",
-      "issueEndDate": "07-Dec-2026",
-      "issuePrice": "Rs 625 to Rs.657",
-      "issueSize": "31747742",
-      "issueStartDate": "03-Dec-2026",
+      "company": "Encube Ethicals Limited",
+      "htmSym": "encube",
+      "ipoEndDate": "07-DEC-2026",
+      "ipoStartDate": "03-DEC-2026",
+      "issuePrice": "-",
       "issueType": "Offer for Sale",
-      "oldSymbol": null,
-      "orderEndDate": "2026-12-07 00:00:00",
-      "orderStartDate": "2026-12-03 00:00:00",
-      "segment": "Equity",
-      "series": "EQ",
-      "status": "Active",
+      "linkRemovalDate": "07-DEC-2026",
+      "listingDate": "-",
+      "priceRange": "Rs 625 to Rs.657",
+      "securityType": "Equity",
       "symbol": "ENCUBE",
-      "category": "Total",
-      "noOfSharesOffered": "3.1747742E7",
-      "noOfTime": "1.6198099379792112",
-      "noOfsharesBid": "5.1425308E7",
-      "srNo": null,
-      "noOfShareOfferedcons": "3.1747742E7",
-      "noOfSharesBidcons": "7.0693656E7",
-      "noOfTotalMeantcons": "2.226730203363754",
-      "categorycons": "Total"
+      "symbolOld": null
      },
      "detail": {
       "companyName": "ENCUBE",
@@ -2711,148 +4739,148 @@
        {
         "category": "Qualified Institutional Buyers(QIBs)",
         "noOfSharesOffered": "9030401",
-        "noOfTime": "1.2922489267087918",
-        "noOfsharesBid": "11669526",
+        "noOfTime": "134.62479772492938",
+        "noOfsharesBid": "1215715908",
         "srNo": "1"
        },
        {
         "category": "Foreign Institutional Investors(FIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "11577918",
+        "noOfsharesBid": "485872398",
         "srNo": "1(a)"
        },
        {
         "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "6468",
+        "noOfsharesBid": "567051628",
         "srNo": "1(b)"
        },
        {
         "category": "Mutual funds",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "308",
+        "noOfsharesBid": "67923966",
         "srNo": "1(c)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "84832",
+        "noOfsharesBid": "94867916",
         "srNo": "1(d)"
        },
        {
         "category": "Non Institutional Investors",
         "noOfSharesOffered": "6772800",
-        "noOfTime": "4.023581974958658",
-        "noOfsharesBid": "27250916",
+        "noOfTime": "42.86955055516182",
+        "noOfsharesBid": "290346892",
         "srNo": "2"
        },
        {
         "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
         "noOfSharesOffered": "4515200",
-        "noOfTime": "4.052761339475549",
-        "noOfsharesBid": "18299028",
+        "noOfTime": "50.83592797661233",
+        "noOfsharesBid": "229534382",
         "srNo": "2.1"
        },
        {
         "category": "Corporates",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "160534",
+        "noOfsharesBid": "1715208",
         "srNo": "2.1(a)"
        },
        {
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "17545044",
+        "noOfsharesBid": "218725562",
         "srNo": "2.1(b)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "593450",
+        "noOfsharesBid": "9093612",
         "srNo": "2.1(c)"
        },
        {
         "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
         "noOfSharesOffered": "2257600",
-        "noOfTime": "3.965223245924876",
-        "noOfsharesBid": "8951888",
+        "noOfTime": "26.936795712260807",
+        "noOfsharesBid": "60812510",
         "srNo": "2.2"
        },
        {
         "category": "Corporates",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "24662",
+        "noOfsharesBid": "140448",
         "srNo": "2.2(a)"
        },
        {
         "category": "Individuals(Other than RIIs)",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "8686876",
+        "noOfsharesBid": "58814536",
         "srNo": "2.2(b)"
        },
        {
         "category": "Others",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "240350",
+        "noOfsharesBid": "1857526",
         "srNo": "2.2(c)"
        },
        {
         "category": "Retail Individual Investors(RIIs)",
         "noOfSharesOffered": "15803200",
-        "noOfTime": "0.785751873038372",
-        "noOfsharesBid": "12417394",
+        "noOfTime": "4.3968273514224965",
+        "noOfsharesBid": "69483942",
         "srNo": "3"
        },
        {
         "category": "Cut Off",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "9598160",
+        "noOfsharesBid": "56949024",
         "srNo": "3(a)"
        },
        {
         "category": "Price bids",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "2819234",
+        "noOfsharesBid": "12534918",
         "srNo": "3(b)"
        },
        {
         "category": "Employees",
         "noOfSharesOffered": "141341",
-        "noOfTime": "0.6188720894857118",
-        "noOfsharesBid": "87472",
+        "noOfTime": "2.646705485315655",
+        "noOfsharesBid": "374088",
         "srNo": "4"
        },
        {
         "category": "Cut Off",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "74954",
+        "noOfsharesBid": "322410",
         "srNo": "4(a)"
        },
        {
         "category": "Price Bids",
         "noOfSharesOffered": "",
         "noOfTime": "",
-        "noOfsharesBid": "12518",
+        "noOfsharesBid": "51678",
         "srNo": "4(b)"
        },
        {
         "category": "Total",
         "noOfSharesOffered": "3.1747742E7",
-        "noOfTime": "1.6198099379792112",
-        "noOfsharesBid": "5.1425308E7",
+        "noOfTime": "49.63883195220624",
+        "noOfsharesBid": "1.57592083E9",
         "srNo": null
        }
       ],
@@ -3029,632 +5057,154 @@
         {
          "category": "Qualified Institutional Buyers(QIBs)",
          "noOfShareOffered": "9030401",
-         "noOfSharesBid": "12682758",
-         "noOfTotalMeant": "1.4044512530506674",
+         "noOfSharesBid": "2044129868",
+         "noOfTotalMeant": "226.36091885620584",
          "srNo": "1"
         },
         {
          "category": "Foreign Institutional Investors(FIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "11670472",
+         "noOfSharesBid": "715573936",
          "noOfTotalMeant": "",
          "srNo": "1(a)"
         },
         {
          "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "8316",
+         "noOfSharesBid": "841903458",
          "noOfTotalMeant": "",
          "srNo": "1(b)"
         },
         {
          "category": "Mutual funds",
          "noOfShareOffered": "",
-         "noOfSharesBid": "182908",
+         "noOfSharesBid": "178782714",
          "noOfTotalMeant": "",
          "srNo": "1(c)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "821062",
+         "noOfSharesBid": "307869760",
          "noOfTotalMeant": "",
          "srNo": "1(d)"
         },
         {
          "category": "Non Institutional Investors",
          "noOfShareOffered": "6772800",
-         "noOfSharesBid": "36559424",
-         "noOfTotalMeant": "5.397977793527049",
+         "noOfSharesBid": "427059688",
+         "noOfTotalMeant": "63.05511575714623",
          "srNo": "2"
         },
         {
          "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
          "noOfShareOffered": "4515200",
-         "noOfSharesBid": "23998766",
-         "noOfTotalMeant": "5.315105864635011",
+         "noOfSharesBid": "333403884",
+         "noOfTotalMeant": "73.84033575478384",
          "srNo": "2.1"
         },
         {
          "category": "Corporates",
          "noOfShareOffered": "",
-         "noOfSharesBid": "195932",
+         "noOfSharesBid": "2709454",
          "noOfTotalMeant": "",
          "srNo": "2.1(a)"
         },
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "23152096",
+         "noOfSharesBid": "319516472",
          "noOfTotalMeant": "",
          "srNo": "2.1(b)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "650738",
+         "noOfSharesBid": "11177958",
          "noOfTotalMeant": "",
          "srNo": "2.1(c)"
         },
         {
          "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
          "noOfShareOffered": "2257600",
-         "noOfSharesBid": "12560658",
-         "noOfTotalMeant": "5.563721651311127",
+         "noOfSharesBid": "93655804",
+         "noOfTotalMeant": "41.48467576187101",
          "srNo": "2.2"
         },
         {
          "category": "Corporates",
          "noOfShareOffered": "",
-         "noOfSharesBid": "30140",
+         "noOfSharesBid": "176286",
          "noOfTotalMeant": "",
          "srNo": "2.2(a)"
         },
         {
          "category": "Individuals(Other than RIIs)",
          "noOfShareOffered": "",
-         "noOfSharesBid": "12282534",
+         "noOfSharesBid": "91484338",
          "noOfTotalMeant": "",
          "srNo": "2.2(b)"
         },
         {
          "category": "Others",
          "noOfShareOffered": "",
-         "noOfSharesBid": "247984",
+         "noOfSharesBid": "1995180",
          "noOfTotalMeant": "",
          "srNo": "2.2(c)"
         },
         {
          "category": "Retail Individual Investors(RIIs)",
          "noOfShareOffered": "15803200",
-         "noOfSharesBid": "21252000",
-         "noOfTotalMeant": "1.3447909284195605",
+         "noOfSharesBid": "126159748",
+         "noOfTotalMeant": "7.983177331173433",
          "srNo": "3"
         },
         {
          "category": "Cut Off",
          "noOfShareOffered": "",
-         "noOfSharesBid": "18085540",
+         "noOfSharesBid": "111031580",
          "noOfTotalMeant": "",
          "srNo": "3(a)"
         },
         {
          "category": "Price bids",
          "noOfShareOffered": "",
-         "noOfSharesBid": "3166460",
+         "noOfSharesBid": "15128168",
          "noOfTotalMeant": "",
          "srNo": "3(b)"
         },
         {
          "category": "Employees",
          "noOfShareOffered": "141341",
-         "noOfSharesBid": "199474",
-         "noOfTotalMeant": "1.4112960853538605",
+         "noOfSharesBid": "837254",
+         "noOfTotalMeant": "5.9236456512972175",
          "srNo": "4"
         },
         {
          "category": "Cut Off",
          "noOfShareOffered": "",
-         "noOfSharesBid": "163394",
+         "noOfSharesBid": "683848",
          "noOfTotalMeant": "",
          "srNo": "4(a)"
         },
         {
          "category": "Price Bids",
          "noOfShareOffered": "",
-         "noOfSharesBid": "36080",
+         "noOfSharesBid": "153406",
          "noOfTotalMeant": "",
          "srNo": "4(b)"
         },
         {
          "category": "Total",
          "noOfShareOffered": "3.1747742E7",
-         "noOfSharesBid": "7.0693656E7",
-         "noOfTotalMeant": "2.226730203363754",
+         "noOfSharesBid": "2.598186558E9",
+         "noOfTotalMeant": "81.83846769322996",
          "srNo": null
         }
        ],
        "heading": null,
        "symbol": null,
-       "updateTime": "Updated as on 04-Dec-2026 17:00:00"
-      }
-     }
-    },
-    "bse": {}
-   }
-  },
-  {
-   "id": "mehta-hitech-industries",
-   "companyName": "Mehta Hitech Industries Limited",
-   "exchanges": [
-    "NSE"
-   ],
-   "symbol": "MEHTAHITEC",
-   "bseScripCode": null,
-   "series": "EQ",
-   "status": "upcoming",
-   "issueType": "Book Building",
-   "issueStartDate": "2026-12-08",
-   "issueEndDate": "2026-12-10",
-   "listingDate": null,
-   "priceBand": {
-    "min": 225.0,
-    "max": 240.0,
-    "currency": "INR"
-   },
-   "issuePrice": null,
-   "faceValue": 10.0,
-   "lotSize": 60,
-   "issueSize": {
-    "shares": 6396000,
-    "amount": null
-   },
-   "leadManagers": [
-    "Beeline Capital Advisors Private Limited"
-   ],
-   "registrar": "KFIN Technologies Limited",
-   "subscription": {
-    "timesSubscribed": 0.0,
-    "sharesOffered": null,
-    "sharesBid": null,
-    "categories": null
-   },
-   "urls": {
-    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=MEHTAHITEC&series=EQ&type=Upcoming",
-    "bse": null
-   },
-   "raw": {
-    "nse": {
-     "list": {
-      "companyName": "Mehta Hitech Industries Limited",
-      "issueEndDate": "10-Dec-2026",
-      "issuePrice": "Rs.225 to Rs.240",
-      "issueSize": "6396000",
-      "issueStartDate": "08-Dec-2026",
-      "issueType": "Fresh Issue",
-      "oldSymbol": null,
-      "orderEndDate": "2026-12-10 00:00:00",
-      "orderStartDate": "2026-12-08 00:00:00",
-      "segment": null,
-      "series": "Equity",
-      "status": "Forthcoming",
-      "symbol": "MEHTAHITEC"
-     },
-     "detail": {
-      "companyName": "MEHTAHITEC",
-      "metaInfo": {},
-      "bidDetails": [
-       {
-        "category": "Total",
-        "noOfSharesOffered": "0.0",
-        "noOfTime": "0.00",
-        "noOfsharesBid": "0.0",
-        "srNo": null
-       }
-      ],
-      "issueInfo": {
-       "dataList": [
-        {
-         "title": "Mehta Hitech Industries Limited ",
-         "value": ""
-        },
-        {
-         "title": null,
-         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 28 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall at all times maintain the electronic records relating to such forms for a minimum period of three years.\""
-        },
-        {
-         "title": "Symbol",
-         "value": "MEHTAHITEC"
-        },
-        {
-         "title": "Issue Period",
-         "value": "08-Dec-2026 to 10-Dec-2026"
-        },
-        {
-         "title": "Cut-off time for UPI Mandate Confirmation",
-         "value": "\"10-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.\""
-        },
-        {
-         "title": "Issue Size",
-         "value": "\"Initial Public Offer comprising of Fresh Issue of upto 6,396,000 Equity Shares (Including Eligible Employee Reservation portion of up to 1,20,000 Equity Shares)\""
-        },
-        {
-         "title": "Issue Type",
-         "value": "Book Building"
-        },
-        {
-         "title": "Price Range",
-         "value": "Rs. 225 to Rs. 240 per Equity Share"
-        },
-        {
-         "title": "Discount",
-         "value": "Rs. 22 per equity share to Eligible Employees"
-        },
-        {
-         "title": "Face Value",
-         "value": "Rs. 10 per Equity Share"
-        },
-        {
-         "title": "Tick Size",
-         "value": "Re. 1"
-        },
-        {
-         "title": "Bid Lot",
-         "value": "60 Equity Shares and in multiples thereof"
-        },
-        {
-         "title": "Minimum Order Quantity",
-         "value": "60 Equity Shares"
-        },
-        {
-         "title": "Maximum Subscription Amount for Retail Investor",
-         "value": "\"Rs. 2,00,000\""
-        },
-        {
-         "title": "Maximum Subscription Amount for Employee",
-         "value": "\"Rs. 5,00,000\""
-        },
-        {
-         "title": "IPO Market Timings",
-         "value": "10.00 a.m. to 5.00 p.m."
-        },
-        {
-         "title": "Book Running Lead Managers",
-         "value": "Beeline Capital Advisors Private Limited"
-        },
-        {
-         "title": "Sponsor Bank",
-         "value": "ICICI Bank Limited"
-        },
-        {
-         "title": "Categories",
-         "value": "\"FI, IC, MF, FII, OTH, CO, IND, NOH and EMP\""
-        },
-        {
-         "title": "Sub-Categories applicable for UPI",
-         "value": "IND and EMP (upto Rs 5 Lakhs)"
-        },
-        {
-         "title": "Name of the Registrar",
-         "value": "KFIN Technologies Limited"
-        },
-        {
-         "title": "Address of the Registrar",
-         "value": "\"301, The Centrium, 3rd Floor 57, Lal Bahadur Shastri Road, Nav Pada, Kurla (West), Mumbai 400070, Maharashtra, India\""
-        },
-        {
-         "title": "Contact person name number and Email id",
-         "value": "\"M. Murali Krishna , +91 40 67162222, mehta.ipo@kfintech.com\""
-        },
-        {
-         "title": "e-form link",
-         "value": "https://bidcollection.nseindia.com/asba/"
-        },
-        {
-         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
-         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
-        },
-        {
-         "title": "Ratios / Basis of Issue Price",
-         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MEHTAHITEC.zip"
-        },
-        {
-         "title": "Red Herring Prospectus",
-         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_MEHTAHITEC.zip"
-        },
-        {
-         "title": "Bidding Centers",
-         "value": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_MEHTAHITEC.zip"
-        },
-        {
-         "title": "Sample Application Forms",
-         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_MEHTAHITEC.zip"
-        },
-        {
-         "title": "Security Parameters (Pre Anchor)",
-         "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_MEHTAHITEC.zip"
-        },
-        {
-         "title": "Processing of ASBA Applications",
-         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
-        },
-        {
-         "title": "Remark",
-         "value": "\"The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO only.\""
-        },
-        {
-         "title": "List of mobile applications accepting UPI as Payment Option",
-         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
-        },
-        {
-         "title": "Video link  for UPI based ASBA process",
-         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
-        },
-        {
-         "title": "Video link  for BHIM UPI Registration",
-         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
-        }
-       ],
-       "symbol": "MEHTAHITEC"
-      },
-      "activeCat": {
-       "dataList": [
-        {
-         "category": "Category",
-         "noOfShareOffered": "No.of shares offered/reserved",
-         "noOfSharesBid": "No. of shares bid for",
-         "noOfTotalMeant": "No. of times of total meant for the category",
-         "srNo": "Sr.No."
-        },
-        {
-         "category": "Total",
-         "noOfShareOffered": "0.0",
-         "noOfSharesBid": "0.0",
-         "noOfTotalMeant": "0.00",
-         "srNo": null
-        }
-       ],
-       "heading": null,
-       "symbol": null,
-       "updateTime": "Updated as on null"
-      }
-     }
-    },
-    "bse": {}
-   }
-  },
-  {
-   "id": "milestone-gears",
-   "companyName": "Milestone Gears Limited",
-   "exchanges": [
-    "NSE"
-   ],
-   "symbol": "MILEGEARS",
-   "bseScripCode": null,
-   "series": "EQ",
-   "status": "upcoming",
-   "issueType": "Book Building",
-   "issueStartDate": "2026-12-08",
-   "issueEndDate": "2026-12-10",
-   "listingDate": null,
-   "priceBand": {
-    "min": 211.0,
-    "max": 222.0,
-    "currency": "INR"
-   },
-   "issuePrice": null,
-   "faceValue": 2.0,
-   "lotSize": 67,
-   "issueSize": {
-    "shares": 46208526,
-    "amount": null
-   },
-   "leadManagers": [
-    "JM Financial Limited",
-    "AXIS Capital Limited",
-    "Motilal Oswal Investment Advisors Limited"
-   ],
-   "registrar": "KFin Technologies Limited",
-   "subscription": {
-    "timesSubscribed": 0.0,
-    "sharesOffered": null,
-    "sharesBid": null,
-    "categories": null
-   },
-   "urls": {
-    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=MILEGEARS&series=EQ&type=Upcoming",
-    "bse": null
-   },
-   "raw": {
-    "nse": {
-     "list": {
-      "companyName": "Milestone Gears Limited",
-      "issueEndDate": "10-Dec-2026",
-      "issuePrice": "Rs.211 to Rs.222",
-      "issueSize": "46208526",
-      "issueStartDate": "08-Dec-2026",
-      "issueType": "Offer for Sale + Fresh Issue",
-      "oldSymbol": null,
-      "orderEndDate": "2026-12-10 00:00:00",
-      "orderStartDate": "2026-12-08 00:00:00",
-      "segment": null,
-      "series": "Equity",
-      "status": "Forthcoming",
-      "symbol": "MILEGEARS"
-     },
-     "detail": {
-      "companyName": "MILEGEARS",
-      "metaInfo": {},
-      "bidDetails": [
-       {
-        "category": "Total",
-        "noOfSharesOffered": "0.0",
-        "noOfTime": "0.00",
-        "noOfsharesBid": "0.0",
-        "srNo": null
-       }
-      ],
-      "issueInfo": {
-       "dataList": [
-        {
-         "title": "Milestone Gears Limited",
-         "value": ""
-        },
-        {
-         "title": null,
-         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 28 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall at all times maintain the electronic records relating to such forms for a minimum period of three years.\""
-        },
-        {
-         "title": "Symbol",
-         "value": "MILEGEARS"
-        },
-        {
-         "title": "Issue Period",
-         "value": "08-Dec-2026 to 10-Dec-2026"
-        },
-        {
-         "title": "Cut-off time for UPI Mandate Confirmation",
-         "value": "\"10-Dec-2026 (upto 5:00 PM) The new cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence, investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate.\""
-        },
-        {
-         "title": "Issue Size",
-         "value": "Initial Public Offer comprising of Fresh issue aggregating up to Rs. 8000 million and Offer for Sale aggregating up to Rs. 1750 million"
-        },
-        {
-         "title": "Issue Type",
-         "value": "Book Building"
-        },
-        {
-         "title": "Price Range",
-         "value": "Rs. 211 to Rs. 222 per Equity Share"
-        },
-        {
-         "title": "Discount",
-         "value": "NA"
-        },
-        {
-         "title": "Face Value",
-         "value": "Rs. 2 per Equity Share"
-        },
-        {
-         "title": "Tick Size",
-         "value": "Re. 1"
-        },
-        {
-         "title": "Bid Lot",
-         "value": "67 Equity Shares and in multiples thereof"
-        },
-        {
-         "title": "Minimum Order Quantity",
-         "value": "67 Equity Shares"
-        },
-        {
-         "title": "Maximum Subscription Amount for Retail Investor",
-         "value": "\"Rs. 2,00,000\""
-        },
-        {
-         "title": "IPO Market Timings",
-         "value": "10.00 a.m. to 5.00 p.m."
-        },
-        {
-         "title": "Book Running Lead Managers",
-         "value": "\"JM Financial Limited, AXIS Capital Limited and Motilal Oswal Investment Advisors Limited\""
-        },
-        {
-         "title": "Sponsor Bank",
-         "value": "Axis Bank Limited and HDFC Bank Limited"
-        },
-        {
-         "title": "Categories",
-         "value": "\"FI, IC, MF, FII, OTH, CO, IND, NOH\""
-        },
-        {
-         "title": "Sub-Categories applicable for UPI",
-         "value": "IND (upto 5 Lakhs)"
-        },
-        {
-         "title": "Name of the Registrar",
-         "value": "KFin Technologies Limited"
-        },
-        {
-         "title": "Address of the Registrar",
-         "value": "\"Selenium, Tower B, Plot No. 31 and 32, Gachibowli, Financial District, Nanakramguda, Serilingampally, Hyderabad 500 032, Telangana, India\""
-        },
-        {
-         "title": "Contact person name number and Email id",
-         "value": "\"Williams R, +91 40 6716 2222, milestone.ipo@kfintech.com\""
-        },
-        {
-         "title": "e-form link",
-         "value": "https://bidcollection.nseindia.com/asba"
-        },
-        {
-         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
-         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
-        },
-        {
-         "title": "Ratios / Basis of Issue Price",
-         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MILEGEARS.zip"
-        },
-        {
-         "title": "Red Herring Prospectus",
-         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip"
-        },
-        {
-         "title": "Bidding Centers",
-         "value": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_MILEGEARS.zip"
-        },
-        {
-         "title": "Sample Application Forms",
-         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_MILEGEARS.zip"
-        },
-        {
-         "title": "Security Parameters (Pre Anchor)",
-         "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_MILEGEARS.zip"
-        },
-        {
-         "title": "Processing of ASBA Applications",
-         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
-        },
-        {
-         "title": "Remark",
-         "value": "\"The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO only.\""
-        },
-        {
-         "title": "List of mobile applications accepting UPI as Payment Option",
-         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
-        },
-        {
-         "title": "Video link  for UPI based ASBA process",
-         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
-        },
-        {
-         "title": "Video link  for BHIM UPI Registration",
-         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
-        }
-       ],
-       "symbol": "MILEGEARS"
-      },
-      "activeCat": {
-       "dataList": [
-        {
-         "category": "Category",
-         "noOfShareOffered": "No.of shares offered/reserved",
-         "noOfSharesBid": "No. of shares bid for",
-         "noOfTotalMeant": "No. of times of total meant for the category",
-         "srNo": "Sr.No."
-        },
-        {
-         "category": "Total",
-         "noOfShareOffered": "0.0",
-         "noOfSharesBid": "0.0",
-         "noOfTotalMeant": "0.00",
-         "srNo": null
-        }
-       ],
-       "heading": null,
-       "symbol": null,
-       "updateTime": "Updated as on null"
+       "updateTime": "Updated as on 07-Dec-2026 19:00:00"
       }
      }
     },
@@ -3713,7 +5263,7 @@
       "ipoEndDate": "04-DEC-2026",
       "ipoStartDate": "02-DEC-2026",
       "issuePrice": "-",
-      "issueType": null,
+      "issueType": "Fresh Issue",
       "linkRemovalDate": "04-DEC-2026",
       "listingDate": "-",
       "priceRange": "Rs.60 to Rs.65",
@@ -4208,7 +5758,7 @@
       "ipoEndDate": "04-DEC-2026",
       "ipoStartDate": "02-DEC-2026",
       "issuePrice": "-",
-      "issueType": null,
+      "issueType": "Offer for Sale + Fresh Issue",
       "linkRemovalDate": "04-DEC-2026",
       "listingDate": "-",
       "priceRange": "Rs.105 to Rs.111",
@@ -4708,13 +6258,13 @@
    "issueType": "Book Building",
    "issueStartDate": "2026-12-01",
    "issueEndDate": "2026-12-03",
-   "listingDate": null,
+   "listingDate": "2026-12-08",
    "priceBand": {
     "min": 175.0,
     "max": 180.0,
     "currency": "INR"
    },
-   "issuePrice": null,
+   "issuePrice": 180.0,
    "faceValue": 10.0,
    "lotSize": 800,
    "issueSize": {
@@ -4745,9 +6295,9 @@
       "companyName": "A J Packaging Limited",
       "ipoEndDate": "03-DEC-2026",
       "ipoStartDate": "01-DEC-2026",
-      "issuePrice": "-",
-      "issueType": null,
-      "listingDate": "-",
+      "issuePrice": "180",
+      "issueType": "Offer for Sale + Fresh Issue",
+      "listingDate": "08-DEC-2026",
       "oldSymbol": null,
       "priceRange": "Rs.175 to Rs.180",
       "securityType": "SME",
@@ -4755,8 +6305,28 @@
       "company": "A J Packaging Limited"
      },
      "detail": {
-      "companyName": "AJPACK",
-      "metaInfo": {},
+      "companyName": "A J Packaging Limited",
+      "metaInfo": {
+       "symbol": "AJPACK",
+       "companyName": "A J Packaging Limited",
+       "activeSeries": [
+        "ST"
+       ],
+       "debtSeries": [],
+       "isFNOSec": false,
+       "isCASec": false,
+       "isSLBSec": false,
+       "isDebtSec": false,
+       "isSuspended": false,
+       "tempSuspendedSeries": [],
+       "isETFSec": false,
+       "isDelisted": false,
+       "isin": "INE0HTK01014",
+       "listingDate": "2026-12-08",
+       "isMunicipalBond": false,
+       "isHybridSymbol": false,
+       "segment": "SME"
+      },
       "bidDetails": [
        {
         "category": "Qualified Institutional Buyers(QIBs)",
@@ -5126,13 +6696,13 @@
    "issueType": "Book Building",
    "issueStartDate": "2026-12-01",
    "issueEndDate": "2026-12-03",
-   "listingDate": null,
+   "listingDate": "2026-12-08",
    "priceBand": {
     "min": 163.0,
     "max": 172.0,
     "currency": "INR"
    },
-   "issuePrice": null,
+   "issuePrice": 172.0,
    "faceValue": 10.0,
    "lotSize": 87,
    "issueSize": {
@@ -5164,18 +6734,38 @@
       "htmSym": "matangi",
       "ipoEndDate": "03-DEC-2026",
       "ipoStartDate": "01-DEC-2026",
-      "issuePrice": "-",
-      "issueType": null,
+      "issuePrice": "   172",
+      "issueType": "Offer for Sale + Fresh Issue",
       "linkRemovalDate": "03-DEC-2026",
-      "listingDate": "-",
+      "listingDate": "08-DEC-2026",
       "priceRange": "Rs.163 to Rs.172",
       "securityType": "Equity",
       "symbol": "MATANGI",
       "symbolOld": null
      },
      "detail": {
-      "companyName": "MATANGI",
-      "metaInfo": {},
+      "companyName": "Matangi Rubber Limited",
+      "metaInfo": {
+       "symbol": "MATANGI",
+       "companyName": "Matangi Rubber Limited",
+       "activeSeries": [
+        "BE"
+       ],
+       "debtSeries": [],
+       "isFNOSec": false,
+       "isCASec": false,
+       "isSLBSec": false,
+       "isDebtSec": false,
+       "isSuspended": false,
+       "tempSuspendedSeries": [],
+       "isETFSec": false,
+       "isDelisted": false,
+       "isin": "INE1DHT01017",
+       "listingDate": "2026-12-08",
+       "isMunicipalBond": false,
+       "isHybridSymbol": false,
+       "segment": "EQUITY"
+      },
       "bidDetails": [
        {
         "category": "Qualified Institutional Buyers(QIBs)",
@@ -5625,7 +7215,7 @@
     "max": 99.0,
     "currency": "INR"
    },
-   "issuePrice": 99.0,
+   "issuePrice": 142.0,
    "faceValue": 10.0,
    "lotSize": 1200,
    "issueSize": {
@@ -5655,8 +7245,8 @@
       "companyName": "Airpro Technology India Limited",
       "ipoEndDate": "01-DEC-2026",
       "ipoStartDate": "27-NOV-2026",
-      "issuePrice": "99",
-      "issueType": null,
+      "issuePrice": "142",
+      "issueType": "Offer for Sale + Fresh Issue",
       "listingDate": "04-DEC-2026",
       "oldSymbol": null,
       "priceRange": "Rs.99",
@@ -5986,7 +7576,7 @@
     "max": 191.0,
     "currency": "INR"
    },
-   "issuePrice": 191.0,
+   "issuePrice": 136.0,
    "faceValue": 2.0,
    "lotSize": 78,
    "issueSize": {
@@ -6019,8 +7609,8 @@
       "htmSym": "foodlink",
       "ipoEndDate": "30-NOV-2026",
       "ipoStartDate": "26-NOV-2026",
-      "issuePrice": "   191",
-      "issueType": null,
+      "issuePrice": "   136",
+      "issueType": "Offer for Sale + Fresh Issue",
       "linkRemovalDate": "30-NOV-2026",
       "listingDate": "03-DEC-2026",
       "priceRange": "Rs.181 to Rs.191",
@@ -6497,7 +8087,7 @@
     "max": 142.0,
     "currency": "INR"
    },
-   "issuePrice": 142.0,
+   "issuePrice": 245.0,
    "faceValue": 10.0,
    "lotSize": 1000,
    "issueSize": {
@@ -6527,8 +8117,8 @@
       "companyName": "Shree Siddhivinayak Greentech Industries Limited",
       "ipoEndDate": "27-NOV-2026",
       "ipoStartDate": "25-NOV-2026",
-      "issuePrice": "142",
-      "issueType": null,
+      "issuePrice": "245",
+      "issueType": "Fresh Issue",
       "listingDate": "02-DEC-2026",
       "oldSymbol": null,
       "priceRange": "Rs.130 to Rs.142",
@@ -6919,7 +8509,7 @@
     "max": 136.0,
     "currency": "INR"
    },
-   "issuePrice": 136.0,
+   "issuePrice": 272.0,
    "faceValue": 2.0,
    "lotSize": 110,
    "issueSize": {
@@ -6958,8 +8548,8 @@
       "htmSym": "mahacoal",
       "ipoEndDate": "23-NOV-2026",
       "ipoStartDate": "19-NOV-2026",
-      "issuePrice": "   136",
-      "issueType": null,
+      "issuePrice": "   272",
+      "issueType": "Offer for Sale",
       "linkRemovalDate": "23-NOV-2026",
       "listingDate": "27-NOV-2026",
       "priceRange": "Rs.129 to Rs.136",
@@ -7532,7 +9122,7 @@
     "max": 245.0,
     "currency": "INR"
    },
-   "issuePrice": 245.0,
+   "issuePrice": 94.0,
    "faceValue": 10.0,
    "lotSize": 600,
    "issueSize": {
@@ -7562,8 +9152,8 @@
       "companyName": "Watrana Rentals Limited",
       "ipoEndDate": "23-NOV-2026",
       "ipoStartDate": "19-NOV-2026",
-      "issuePrice": "245",
-      "issueType": null,
+      "issuePrice": "94",
+      "issueType": "Fresh Issue",
       "listingDate": "27-NOV-2026",
       "oldSymbol": null,
       "priceRange": "Rs.232 to Rs.245",
@@ -7970,7 +9560,7 @@
     "max": 272.0,
     "currency": "INR"
    },
-   "issuePrice": 272.0,
+   "issuePrice": 120.0,
    "faceValue": 10.0,
    "lotSize": 55,
    "issueSize": {
@@ -8005,8 +9595,8 @@
       "htmSym": "crystalcp",
       "ipoEndDate": "20-NOV-2026",
       "ipoStartDate": "18-NOV-2026",
-      "issuePrice": "   272",
-      "issueType": null,
+      "issuePrice": "   120",
+      "issueType": "Offer for Sale + Fresh Issue",
       "linkRemovalDate": "20-NOV-2026",
       "listingDate": "26-NOV-2026",
       "priceRange": "Rs.259 to Rs.272",
