@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T03:53:06Z",
+ "generatedAt": "2026-12-31T21:34:07Z",
  "sources": {
   "nse": {
    "ok": true,
@@ -7,13 +7,13 @@
   },
   "bse": {
    "ok": false,
-   "error": "list: BSE GetPublicIssue_par_updated/w failed after 3 tries: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/GetPublicIssue_par_updated/w?flag=1&status=&exchange=&ir_flag=IPO; past 2026: BSE MoreCompanyN/w failed after 3 tries: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/MoreCompanyN/w?Fromdt=2026&company=&flag=1&type=2"
+   "error": "list: BSE GetPublicIssue_par_updated/w failed after 3 tries: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/GetPublicIssue_par_updated/w?flag=1&status=&exchange=&ir_flag=IPO; past 2026: BSE MoreCompanyN/w failed after 3 tries: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/MoreCompanyN/w?Fromdt=2026&company=&flag=1&type=2; past 2027: BSE MoreCompanyN/w failed after 3 tries: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/MoreCompanyN/w?Fromdt=2027&company=&flag=1&type=2"
   }
  },
  "counts": {
   "open": 0,
   "upcoming": 0,
-  "closed": 71
+  "closed": 70
  },
  "ipos": [
   {
@@ -17530,13 +17530,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE302V01026",
+       "slb_isin": "INE302V01026",
        "listingDate": "2026-12-10",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -21420,13 +21421,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE03K401026",
+       "slb_isin": "INE03K401026",
        "listingDate": "2026-11-27",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -25987,13 +25989,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE528L01027",
+       "slb_isin": "INE528L01027",
        "listingDate": "2026-11-02",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -26503,13 +26506,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE0BJO01010",
+       "slb_isin": "INE0BJO01010",
        "listingDate": "2026-10-28",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -27191,13 +27195,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE661T01029",
+       "slb_isin": "INE661T01029",
        "listingDate": "2026-10-28",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -27709,13 +27714,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE28SO01013",
+       "slb_isin": "INE28SO01013",
        "listingDate": "2026-10-23",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -28836,13 +28842,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE0LDG01026",
+       "slb_isin": "INE0LDG01026",
        "listingDate": "2026-10-23",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -29404,13 +29411,14 @@
        "debtSeries": [],
        "isFNOSec": false,
        "isCASec": false,
-       "isSLBSec": false,
+       "isSLBSec": true,
        "isDebtSec": false,
        "isSuspended": false,
        "tempSuspendedSeries": [],
        "isETFSec": false,
        "isDelisted": false,
        "isin": "INE09PO01019",
+       "slb_isin": "INE09PO01019",
        "listingDate": "2026-10-23",
        "isMunicipalBond": false,
        "isHybridSymbol": false,
@@ -33955,428 +33963,6 @@
        "heading": null,
        "symbol": null,
        "updateTime": "Updated as on 05-Oct-2026 19:00:00"
-      }
-     }
-    },
-    "bse": {}
-   }
-  },
-  {
-   "id": "papadmalji-agro-foods",
-   "companyName": "Papadmalji Agro Foods Limited",
-   "exchanges": [
-    "NSE"
-   ],
-   "symbol": "PAPADMALJI",
-   "bseScripCode": null,
-   "series": "SME",
-   "status": "closed",
-   "issueType": "Book Building",
-   "issueStartDate": "2026-09-29",
-   "issueEndDate": "2026-10-01",
-   "listingDate": "2026-10-07",
-   "priceBand": {
-    "min": 69.0,
-    "max": 72.0,
-    "currency": "INR"
-   },
-   "issuePrice": 72.0,
-   "faceValue": 10.0,
-   "lotSize": 1600,
-   "issueSize": {
-    "shares": null,
-    "amount": null
-   },
-   "leadManagers": [
-    "Kreo Capital Private Limited"
-   ],
-   "registrar": "MAS Services Limited",
-   "subscription": {
-    "timesSubscribed": 0.0,
-    "sharesOffered": null,
-    "sharesBid": null,
-    "categories": {
-     "qib": 0.0,
-     "nii": 0.0
-    }
-   },
-   "urls": {
-    "nse": "https://www.nseindia.com/market-data/issue-information?symbol=PAPADMALJI&series=SME&type=Past",
-    "bse": null
-   },
-   "raw": {
-    "nse": {
-     "list": {
-      "companyName": "Papadmalji Agro Foods Limited",
-      "ipoEndDate": "01-OCT-2026",
-      "ipoStartDate": "29-SEP-2026",
-      "issuePrice": "72",
-      "issueType": "Fresh + Offer for sale",
-      "listingDate": "07-OCT-2026",
-      "oldSymbol": null,
-      "priceRange": "Rs.69 to Rs.72",
-      "securityType": "SME",
-      "symbol": "PAPADMALJI",
-      "company": "Papadmalji Agro Foods Limited"
-     },
-     "detail": {
-      "companyName": "Papadmalji Agro Foods Limited",
-      "metaInfo": {
-       "symbol": "PAPADMALJI",
-       "companyName": "Papadmalji Agro Foods Limited",
-       "industry": "Packaged Foods",
-       "activeSeries": [
-        "SM"
-       ],
-       "debtSeries": [],
-       "isFNOSec": false,
-       "isCASec": false,
-       "isSLBSec": false,
-       "isDebtSec": false,
-       "isSuspended": false,
-       "tempSuspendedSeries": [],
-       "isETFSec": false,
-       "isDelisted": false,
-       "isin": "INE1V7901010",
-       "listingDate": "2026-10-07",
-       "isMunicipalBond": false,
-       "isHybridSymbol": false,
-       "segment": "SME"
-      },
-      "bidDetails": [
-       {
-        "category": "Qualified Institutional Buyers(QIBs)",
-        "noOfshareBid": "2779200",
-        "noofapplication": "4",
-        "srNo": "1"
-       },
-       {
-        "category": "Foreign Institutional Investors(FIIs)",
-        "noOfshareBid": "2084800",
-        "noofapplication": "3",
-        "srNo": "1(a)"
-       },
-       {
-        "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
-        "noOfshareBid": "0",
-        "noofapplication": "0",
-        "srNo": "1(b)"
-       },
-       {
-        "category": "Mutual funds",
-        "noOfshareBid": "0",
-        "noofapplication": "0",
-        "srNo": "1(c)"
-       },
-       {
-        "category": "Others",
-        "noOfshareBid": "694400",
-        "noofapplication": "1",
-        "srNo": "1(d)"
-       },
-       {
-        "category": "Non Institutional Investors",
-        "noOfshareBid": "1180800",
-        "noofapplication": "39",
-        "srNo": "2"
-       },
-       {
-        "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
-        "noOfshareBid": "1011200",
-        "noofapplication": "9",
-        "srNo": "2.1"
-       },
-       {
-        "category": "Corporates",
-        "noOfshareBid": "144000",
-        "noofapplication": "1",
-        "srNo": "2.1(a)"
-       },
-       {
-        "category": "Individuals(IND category bidding for more than 2 Lots)",
-        "noOfshareBid": "867200",
-        "noofapplication": "8",
-        "srNo": "2.1(b)"
-       },
-       {
-        "category": "Others",
-        "noOfshareBid": "0",
-        "noofapplication": "0",
-        "srNo": "2.1(c)"
-       },
-       {
-        "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
-        "noOfshareBid": "169600",
-        "noofapplication": "30",
-        "srNo": "2.2"
-       },
-       {
-        "category": "Corporates",
-        "noOfshareBid": "4800",
-        "noofapplication": "1",
-        "srNo": "2.2(a)"
-       },
-       {
-        "category": "Individuals(IND category bidding for more than 2 Lots)",
-        "noOfshareBid": "164800",
-        "noofapplication": "29",
-        "srNo": "2.2(b)"
-       },
-       {
-        "category": "Others",
-        "noOfshareBid": "0",
-        "noofapplication": "0",
-        "srNo": "2.2(c)"
-       },
-       {
-        "category": "Individual Investors (IND category bidding for 2 Lots)",
-        "noOfshareBid": "2928000",
-        "noofapplication": "915",
-        "srNo": "3"
-       },
-       {
-        "category": "Total",
-        "noOfshareBid": "6888000",
-        "noofapplication": "958",
-        "srNo": null
-       }
-      ],
-      "issueInfo": {
-       "dataList": [
-        {
-         "title": null,
-         "value": "\"*As per SEBI circular no SEBI/HO/CFD/DIL2/CIR/P/2019/76 dated 28 June 2019 all are requested to comply with the provisions of the aforementioned circular which states as below: Intermediaries shall retain physical application forms submitted by retail individual investors with UPI as a payment mechanism, for a period of six months and thereafter forward the same to the issuer/ Registrar to Issue. However in case of Electronic forms printouts of such applications need not be retained or sent to the issuer. Intermediaries shall, at all times, maintain the electronic records relating to such forms for a minimum period of three years.\""
-        },
-        {
-         "title": "Symbol",
-         "value": "PAPADMALJI"
-        },
-        {
-         "title": "Issue Period",
-         "value": "29-Sep-2026 to 01-Oct-2026"
-        },
-        {
-         "title": "Cut-off time for UPI Mandate Confirmation",
-         "value": "01-Oct-2026 (upto 5:00 PM) The cut-off time for UPI mandate acceptance is 05:00 PM on last day of IPO bidding. Further bids with confirmed status of mandate amount blocked (RC100) shall be considered as valid applications and hence investors are advised to submit their UPI applications in IPO well in advance to avoid any last minute technical/systemic constraints that may hamper their ability to participate in IPOs by successfully accepting the mandate."
-        },
-        {
-         "title": "Issue Size",
-         "value": "\"Initial Public Offer comprising of Fresh issue of up to 25,72,800 equity shares and offer for sale of up to 2,30,400 equity shares (including Market Maker portion of 1,44,000 Equity Shares)\""
-        },
-        {
-         "title": "Issue Type",
-         "value": "Book Building"
-        },
-        {
-         "title": "Price Range",
-         "value": "Rs. 69 to Rs. 72 per equity Share"
-        },
-        {
-         "title": "Lot Size",
-         "value": "1600 Equity Shares"
-        },
-        {
-         "title": "Face Value",
-         "value": "Rs.10 per Equity Share"
-        },
-        {
-         "title": "Tick Size",
-         "value": "Re.1"
-        },
-        {
-         "title": "IPO Market Timings",
-         "value": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)"
-        },
-        {
-         "title": "Book Running Lead Managers",
-         "value": "Kreo Capital Private Limited"
-        },
-        {
-         "title": "Sponsor Bank",
-         "value": "Axis Bank Limited"
-        },
-        {
-         "title": "Categories",
-         "value": "\"FI, IC, MF, FII, OTH, CO, IND and NOH\""
-        },
-        {
-         "title": "Sub-Categories applicable for UPI",
-         "value": "\"IND (Up to Rs. 5,00,000)\""
-        },
-        {
-         "title": "Name of the Registrar",
-         "value": "MAS Services Limited"
-        },
-        {
-         "title": "Address of the Registrar",
-         "value": "\"T-34, 2nd Floor, Okhla Industral Area, Phase II, New Delhi 110 020, India.\""
-        },
-        {
-         "title": "Contact person name number and Email id",
-         "value": "\"Mr. N. C. Pal, 011 4132 0335, ipo@masserv.com  \""
-        },
-        {
-         "title": "e-form link",
-         "value": "https://bidcollection.nseindia.com/asba"
-        },
-        {
-         "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
-         "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
-        },
-        {
-         "title": "Red Herring Prospectus",
-         "value": "https://nsearchives.nseindia.com/content/ipo/RHP_PAPADMALJI.zip"
-        },
-        {
-         "title": "Ratios / Basis of Issue Price",
-         "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PAPADMALJI.zip"
-        },
-        {
-         "title": "Sample Application Forms",
-         "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_PAPADMALJI.zip"
-        },
-        {
-         "title": "Security Parameters",
-         "value": "https://nsearchives.nseindia.com/content/ipo/LIVE_PARAMETERS_PAPADMALJI.zip"
-        },
-        {
-         "title": "Processing of ASBA Applications",
-         "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
-        },
-        {
-         "title": "List of mobile applications accepting UPI as Payment Option",
-         "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
-        },
-        {
-         "title": "Video link  for UPI based ASBA process",
-         "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
-        },
-        {
-         "title": "Video link  for BHIM UPI Registration",
-         "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
-        }
-       ],
-       "heading": "Papadmalji Agro Foods Limited",
-       "symbol": "PAPADMALJI"
-      },
-      "activeCat": {
-       "dataList": [
-        {
-         "category": "Category",
-         "noOfShareOffered": "No.of shares offered/reserved",
-         "noOfSharesBid": "No. of shares bid for",
-         "noOfTotalMeant": "No. of times of total meant for the category",
-         "srNo": "Sr.No."
-        },
-        {
-         "category": "Qualified Institutional Buyers(QIBs)",
-         "noOfShareOffered": "0",
-         "noOfSharesBid": "2779200",
-         "noOfTotalMeant": "0.00",
-         "srNo": "1"
-        },
-        {
-         "category": "Foreign Institutional Investors(FIIs)",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "2084800",
-         "noOfTotalMeant": "",
-         "srNo": "1(a)"
-        },
-        {
-         "category": "Domestic Financial Institutions(Banks/ Financial Institutions(FIs)/ Insurance Companies)",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "0",
-         "noOfTotalMeant": "",
-         "srNo": "1(b)"
-        },
-        {
-         "category": "Mutual funds",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "0",
-         "noOfTotalMeant": "",
-         "srNo": "1(c)"
-        },
-        {
-         "category": "Others",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "694400",
-         "noOfTotalMeant": "",
-         "srNo": "1(d)"
-        },
-        {
-         "category": "Non Institutional Investors",
-         "noOfShareOffered": "0",
-         "noOfSharesBid": "1180800",
-         "noOfTotalMeant": "0.00",
-         "srNo": "2"
-        },
-        {
-         "category": "Non Institutional Investors(Bid amount of more than Ten Lakh Rupees)",
-         "noOfShareOffered": "0",
-         "noOfSharesBid": "1011200",
-         "noOfTotalMeant": "0.00",
-         "srNo": "2.1"
-        },
-        {
-         "category": "Corporates",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "144000",
-         "noOfTotalMeant": "",
-         "srNo": "2.1(a)"
-        },
-        {
-         "category": "Individuals(Other than RIIs)",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "867200",
-         "noOfTotalMeant": "",
-         "srNo": "2.1(b)"
-        },
-        {
-         "category": "Others",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "0",
-         "noOfTotalMeant": "",
-         "srNo": "2.1(c)"
-        },
-        {
-         "category": "Non Institutional Investors(Bid amount of more than Two Lakh Rupees upto Ten Lakh Rupees)",
-         "noOfShareOffered": "0",
-         "noOfSharesBid": "169600",
-         "noOfTotalMeant": "0.00",
-         "srNo": "2.2"
-        },
-        {
-         "category": "Corporates",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "4800",
-         "noOfTotalMeant": "",
-         "srNo": "2.2(a)"
-        },
-        {
-         "category": "Individuals(Other than RIIs)",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "164800",
-         "noOfTotalMeant": "",
-         "srNo": "2.2(b)"
-        },
-        {
-         "category": "Others",
-         "noOfShareOffered": "",
-         "noOfSharesBid": "0",
-         "noOfTotalMeant": "",
-         "srNo": "2.2(c)"
-        },
-        {
-         "category": "Total",
-         "noOfShareOffered": "0.0",
-         "noOfSharesBid": "3960000.0",
-         "noOfTotalMeant": "0.00",
-         "srNo": null
-        }
-       ],
-       "heading": null,
-       "symbol": null,
-       "updateTime": "Updated as on 01-Oct-2026 19:00:00"
       }
      }
     },
